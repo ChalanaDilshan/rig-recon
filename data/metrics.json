@@ -1,8 +1,8 @@
 {
-  "total_skus": 9721,
+  "total_skus": 9718,
   "active_stores": 11,
   "total_categories": 10,
-  "in_stock_skus": 5740,
+  "in_stock_skus": 5737,
   "in_stock_rate": 59.0,
   "categories": [
     {
@@ -115,8 +115,8 @@
     },
     {
       "Source_Store": "Game Street",
-      "total": 442,
-      "in_stock": 442,
+      "total": 439,
+      "in_stock": 439,
       "in_stock_rate": 100.0
     },
     {
