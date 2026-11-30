@@ -1,8 +1,8 @@
 {
-  "total_skus": 9718,
+  "total_skus": 9719,
   "active_stores": 11,
   "total_categories": 10,
-  "in_stock_skus": 5737,
+  "in_stock_skus": 5734,
   "in_stock_rate": 59.0,
   "categories": [
     {
@@ -86,8 +86,8 @@
     {
       "Source_Store": "Nanotek",
       "total": 1968,
-      "in_stock": 1066,
-      "in_stock_rate": 54.2
+      "in_stock": 1062,
+      "in_stock_rate": 54.0
     },
     {
       "Source_Store": "Red Tech",
@@ -115,8 +115,8 @@
     },
     {
       "Source_Store": "Game Street",
-      "total": 439,
-      "in_stock": 439,
+      "total": 440,
+      "in_stock": 440,
       "in_stock_rate": 100.0
     },
     {
