@@ -2,41 +2,41 @@
   "total_skus": 9713,
   "active_stores": 11,
   "total_categories": 10,
-  "in_stock_skus": 5739,
-  "in_stock_rate": 59.1,
+  "in_stock_skus": 5760,
+  "in_stock_rate": 59.3,
   "categories": [
     {
       "Category": "Accessories / Other",
-      "count": 3669,
-      "avg_price": 28636.0,
+      "count": 3670,
+      "avg_price": 28644.0,
       "min_price": 150.0,
       "max_price": 1439000.0
     },
     {
       "Category": "Laptop",
-      "count": 1047,
-      "avg_price": 289532.0,
+      "count": 1048,
+      "avg_price": 289391.0,
       "min_price": 800.0,
       "max_price": 2550000.0
     },
     {
       "Category": "Monitor",
-      "count": 758,
-      "avg_price": 113812.0,
+      "count": 757,
+      "avg_price": 113432.0,
       "min_price": 5500.0,
       "max_price": 811000.0
     },
     {
       "Category": "Motherboard",
-      "count": 619,
-      "avg_price": 82257.0,
+      "count": 617,
+      "avg_price": 81964.0,
       "min_price": 3500.0,
       "max_price": 470000.0
     },
     {
       "Category": "GPU",
       "count": 574,
-      "avg_price": 264806.0,
+      "avg_price": 265320.0,
       "min_price": 2500.0,
       "max_price": 3255000.0
     },
@@ -49,8 +49,8 @@
     },
     {
       "Category": "RAM",
-      "count": 440,
-      "avg_price": 52182.0,
+      "count": 441,
+      "avg_price": 52181.0,
       "min_price": 1000.0,
       "max_price": 499000.0
     },
@@ -86,8 +86,8 @@
     {
       "Source_Store": "Nanotek",
       "total": 1972,
-      "in_stock": 1077,
-      "in_stock_rate": 54.6
+      "in_stock": 1098,
+      "in_stock_rate": 55.7
     },
     {
       "Source_Store": "Red Tech",
