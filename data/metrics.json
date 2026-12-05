@@ -1,77 +1,77 @@
 {
-  "total_skus": 9713,
+  "total_skus": 9901,
   "active_stores": 11,
   "total_categories": 10,
-  "in_stock_skus": 5760,
-  "in_stock_rate": 59.3,
+  "in_stock_skus": 5759,
+  "in_stock_rate": 58.2,
   "categories": [
     {
       "Category": "Accessories / Other",
-      "count": 3670,
-      "avg_price": 28644.0,
+      "count": 3671,
+      "avg_price": 28659.0,
       "min_price": 150.0,
       "max_price": 1439000.0
     },
     {
       "Category": "Laptop",
-      "count": 1048,
-      "avg_price": 289328.0,
+      "count": 1118,
+      "avg_price": 299565.0,
       "min_price": 800.0,
       "max_price": 2550000.0
     },
     {
       "Category": "Monitor",
-      "count": 757,
-      "avg_price": 113432.0,
+      "count": 801,
+      "avg_price": 111170.0,
       "min_price": 5500.0,
       "max_price": 811000.0
     },
     {
       "Category": "Motherboard",
-      "count": 617,
-      "avg_price": 81964.0,
+      "count": 632,
+      "avg_price": 81365.0,
       "min_price": 3500.0,
       "max_price": 470000.0
     },
     {
       "Category": "GPU",
-      "count": 574,
-      "avg_price": 265320.0,
+      "count": 579,
+      "avg_price": 266130.0,
       "min_price": 2500.0,
       "max_price": 3255000.0
     },
     {
+      "Category": "Storage",
+      "count": 468,
+      "avg_price": 38824.0,
+      "min_price": 850.0,
+      "max_price": 264000.0
+    },
+    {
       "Category": "CPU",
-      "count": 448,
-      "avg_price": 91124.0,
+      "count": 460,
+      "avg_price": 91160.0,
       "min_price": 1400.0,
       "max_price": 1100000.0
     },
     {
       "Category": "RAM",
-      "count": 441,
-      "avg_price": 52181.0,
+      "count": 442,
+      "avg_price": 52196.0,
       "min_price": 1000.0,
       "max_price": 499000.0
     },
     {
-      "Category": "Storage",
-      "count": 432,
-      "avg_price": 38923.0,
-      "min_price": 850.0,
-      "max_price": 264000.0
-    },
-    {
       "Category": "PSU",
-      "count": 385,
-      "avg_price": 42535.0,
+      "count": 387,
+      "avg_price": 42405.0,
       "min_price": 2700.0,
       "max_price": 572000.0
     },
     {
       "Category": "Casing",
-      "count": 315,
-      "avg_price": 36519.0,
+      "count": 319,
+      "avg_price": 36249.0,
       "min_price": 1820.0,
       "max_price": 299000.0
     }
@@ -85,9 +85,9 @@
     },
     {
       "Source_Store": "Nanotek",
-      "total": 1972,
-      "in_stock": 1098,
-      "in_stock_rate": 55.7
+      "total": 1973,
+      "in_stock": 1095,
+      "in_stock_rate": 55.5
     },
     {
       "Source_Store": "Red Tech",
@@ -109,21 +109,21 @@
     },
     {
       "Source_Store": "Pc Builders",
-      "total": 447,
-      "in_stock": 447,
+      "total": 448,
+      "in_stock": 448,
       "in_stock_rate": 100.0
     },
     {
       "Source_Store": "Game Street",
-      "total": 434,
-      "in_stock": 434,
+      "total": 431,
+      "in_stock": 431,
       "in_stock_rate": 100.0
     },
     {
       "Source_Store": "Techzone",
-      "total": 232,
-      "in_stock": 186,
-      "in_stock_rate": 80.2
+      "total": 421,
+      "in_stock": 190,
+      "in_stock_rate": 45.1
     },
     {
       "Source_Store": "Galle Laptop",

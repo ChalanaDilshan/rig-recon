@@ -10,8 +10,8 @@ Nanotek,Graphics Card,ZOTAC GAMING GeForce RTX 5060 Ti 8GB Twin Edge,"219,000 LK
 Nanotek,Graphics Card,ANTEC DAGGER ARGB GPU HOLDER,"8,500 LKR",In Stock,https://www.nanotek.lk/product/antec-dagger-argb-gpu-holder
 Nanotek,Graphics Card,MSI GeForce RTX 5070 Ti 16G GAMING TRIO OC,"699,000 LKR",In Stock,https://www.nanotek.lk/product/msi-geforce-rtx-5070-ti-16g-gaming-trio-oc-1
 Nanotek,Graphics Card,MSI GeForce RTX 5050 8GB SHADOW 2X OC,"157,000 LKR",In Stock,https://www.nanotek.lk/product/msi-geforce-rtx-5050-8gb-shadow-2x-oc
-Nanotek,Graphics Card,MSI Geforce RTX 5080 16G VENTUS 3X OC,"770,000 LKR",In Stock,https://www.nanotek.lk/product/msi-geforce-rtx-5080-16g-ventus-3x-oc
-Nanotek,Graphics Card,MSI RTX 5060 TI VENTUS 2X OC PLUS 8GB,"229,000 LKR",In Stock,https://www.nanotek.lk/product/msi-rtx-5060-ti-ventus-2x-oc-plus-8gb
+Nanotek,Graphics Card,MSI Geforce RTX 5080 16G VENTUS 3X OC,"770,000 LKR",Out of Stock,https://www.nanotek.lk/product/msi-geforce-rtx-5080-16g-ventus-3x-oc
+Nanotek,Graphics Card,MSI RTX 5060 TI VENTUS 2X OC PLUS 8GB,"229,000 LKR",Out of Stock,https://www.nanotek.lk/product/msi-rtx-5060-ti-ventus-2x-oc-plus-8gb
 Nanotek,Graphics Card,NVIDIA RTX 2000 Ada Generation 16GB,"515,000 LKR",In Stock,https://www.nanotek.lk/product/nvidia-rtx-2000-ada-generation-16gb
 Nanotek,Graphics Card,MSI GeForce RTX 3060 Ventus 2X OC 12GB GDDR6,"199,000 LKR",In Stock,https://www.nanotek.lk/product/msi-geforce-rtx-3060-ventus-2x-oc-12gb-gddr6
 Nanotek,Graphics Card,MSI GeForce RTX 5090 32G VENTUS 3X OC,"2,305,000 LKR",In Stock,https://www.nanotek.lk/product/msi-geforce-rtx-5090-32g-ventus-3x-oc
@@ -71,7 +71,7 @@ Nanotek,Apple,APPLE MAC MINI M6 16GB 256GB,"329,000 LKR",In Stock,https://www.na
 Nanotek,Apple,APPLE MAC MINI M6 16GB 512GB,"459,000 LKR",In Stock,https://www.nanotek.lk/product/apple-mac-mini-m6-16gb-512gb
 Nanotek,Apple,"APPLE MACBOOK PRO M5 14"" 16GB 1TB","699,000 LKR",In Stock,https://www.nanotek.lk/product/apple-macbook-pro-m5-14-16gb-1tb
 Nanotek,Apple,"APPLE MACBOOK AIR M5 15"" 16GB 512GB","579,000 LKR",In Stock,https://www.nanotek.lk/product/apple-macbook-air-m5-15-16gb-512gb
-Nanotek,Apple,"APPLE MACBOOK AIR M5 13"" 16GB 512GB","429,000 LKR",In Stock,https://www.nanotek.lk/product/apple-macbook-air-m5-13-16gb-512gb
+Nanotek,Apple,"APPLE MACBOOK AIR M5 13"" 16GB 512GB","429,000 LKR",Out of Stock,https://www.nanotek.lk/product/apple-macbook-air-m5-13-16gb-512gb
 Nanotek,Apple,APPLE MAC MINI M4 16GB 512GB,"349,000 LKR",In Stock,https://www.nanotek.lk/product/apple-mac-mini-m4-16gb-512gb
 Nanotek,Apple,Apple Macbook Neo 8GB 256GB,"249,000 LKR",In Stock,https://www.nanotek.lk/product/apple-macbook-neo-8gb-256gb
 Nanotek,Apple,Apple Macbook Neo 8GB 512GB,"299,000 LKR",In Stock,https://www.nanotek.lk/product/apple-macbook-neo-8gb-512gb
@@ -402,7 +402,7 @@ Nanotek,Motherboards,ASUS PRIME H610M-K CSM DDR5,"33,000 LKR",In Stock,https://w
 Nanotek,Motherboards,Asus TUF GAMING B860-PLUS WIFI,"94,000 LKR",In Stock,https://www.nanotek.lk/product/asus-tuf-gaming-b860-plus-wifi
 Nanotek,Motherboards,MSI PRO B860M-A WIFI DDR5,"86,500 LKR",In Stock,https://www.nanotek.lk/product/msi-pro-b860m-a-wifi-ddr5
 Nanotek,Motherboards,MSI A520M-A PRO,"26,500 LKR",In Stock,https://www.nanotek.lk/product/msi-a520m-a-pro
-Nanotek,Motherboards,MSI B760M GAMING PLUS WIFI,"67,000 LKR",In Stock,https://www.nanotek.lk/product/msi-b760m-gaming-plus-wifi
+Nanotek,Motherboards,MSI B760M GAMING PLUS WIFI DDR4,"67,000 LKR",In Stock,https://www.nanotek.lk/product/msi-b760m-gaming-plus-wifi-ddr4
 Nanotek,Motherboards,ASROCK B860M STEEL LEGEND WIFI DDR5,"84,500 LKR",In stock,https://www.nanotek.lk/product/asrock-b860m-steel-legend-wifi-ddr5
 Nanotek,Motherboards,MSI PRO A620AM-B EVO,"40,000 LKR",In Stock,https://www.nanotek.lk/product/msi-pro-a620am-b-evo
 Nanotek,Motherboards,MSI B760 GAMING PLUS WIFI DDR5,"68,500 LKR",In Stock,https://www.nanotek.lk/product/msi-b760-gaming-plus-wifi-ddr5
@@ -442,7 +442,7 @@ Nanotek,Memory Ram,TEAM ELITE 16GB DDR5 5600MHZ - LAPTOP RAM,"77,500 LKR",In sto
 Nanotek,Memory Ram,CRUCIAL 8GB DDR4 3200MHZ - LAPTOP RAM,"28,500 LKR",In Stock,https://www.nanotek.lk/product/crucial-8gb-ddr4-3200mhz-laptop-ram
 Nanotek,Memory Ram,Corsair Vengeance LPX 8GB 3200Mhz DDR4,"31,500 LKR",In Stock,https://www.nanotek.lk/product/corsair-vengeance-lpx-8gb-3200mhz-ddr4
 Nanotek,Memory Ram,CORSAIR VENGEANCE RGB 64GB (2X32GB) DDR5 6000MHZ - AMD,"399,000 LKR",In Stock,https://www.nanotek.lk/product/corsair-vengeance-rgb-64gb-2x32gb-ddr5-6000mhz-amd
-Nanotek,Memory Ram,CORSAIR VENGEANCE RGB 32GB (2X16GB) DDR5 6000MHZ KIT,"185,000 LKR",In Stock,https://www.nanotek.lk/product/corsair-vengeance-rgb-32gb-2x16gb-ddr5-6000mhz-kit-1
+Nanotek,Memory Ram,CORSAIR VENGEANCE RGB 32GB (2X16GB) DDR5 6000MHZ KIT,"185,000 LKR",Out of Stock,https://www.nanotek.lk/product/corsair-vengeance-rgb-32gb-2x16gb-ddr5-6000mhz-kit-1
 Nanotek,Memory Ram,Team TFORCE VULCAN Z 8GB 3200MHZ DDR4,"29,500 LKR",In Stock,https://www.nanotek.lk/product/team-tforce-vulcan-z-8gb-3200mhz-ddr4
 Nanotek,Memory Ram,TEAM TFORCE VULCAN 16GB 5600MHZ DDR5 - INTEL,"91,000 LKR",In stock,https://www.nanotek.lk/product/team-tforce-vulcan-16gb-5600mhz-ddr5-intel
 Nanotek,Memory Ram,ADATA DDR5 16GB 5600MHZ - LAPTOP RAM,"89,000 LKR",In Stock,https://www.nanotek.lk/product/adata-ddr5-16gb-5600mhz-laptop-ram
