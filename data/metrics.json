@@ -1,8 +1,8 @@
 {
-  "total_skus": 9906,
+  "total_skus": 9909,
   "active_stores": 11,
   "total_categories": 10,
-  "in_stock_skus": 5763,
+  "in_stock_skus": 5766,
   "in_stock_rate": 58.2,
   "categories": [
     {
@@ -28,8 +28,8 @@
     },
     {
       "Category": "Motherboard",
-      "count": 634,
-      "avg_price": 81298.0,
+      "count": 636,
+      "avg_price": 81238.0,
       "min_price": 3500.0,
       "max_price": 470000.0
     },
@@ -85,8 +85,8 @@
     },
     {
       "Source_Store": "Nanotek",
-      "total": 1975,
-      "in_stock": 1096,
+      "total": 1977,
+      "in_stock": 1098,
       "in_stock_rate": 55.5
     },
     {
@@ -109,8 +109,8 @@
     },
     {
       "Source_Store": "Pc Builders",
-      "total": 451,
-      "in_stock": 451,
+      "total": 452,
+      "in_stock": 452,
       "in_stock_rate": 100.0
     },
     {
