@@ -1,8 +1,8 @@
 {
-  "total_skus": 9917,
+  "total_skus": 9918,
   "active_stores": 11,
   "total_categories": 10,
-  "in_stock_skus": 5774,
+  "in_stock_skus": 5773,
   "in_stock_rate": 58.2,
   "categories": [
     {
@@ -14,8 +14,8 @@
     },
     {
       "Category": "Laptop",
-      "count": 1121,
-      "avg_price": 298794.0,
+      "count": 1122,
+      "avg_price": 298752.0,
       "min_price": 800.0,
       "max_price": 2550000.0
     },
@@ -28,8 +28,8 @@
     },
     {
       "Category": "Motherboard",
-      "count": 642,
-      "avg_price": 81194.0,
+      "count": 643,
+      "avg_price": 81110.0,
       "min_price": 3500.0,
       "max_price": 470000.0
     },
@@ -50,7 +50,7 @@
     {
       "Category": "CPU",
       "count": 460,
-      "avg_price": 91123.0,
+      "avg_price": 91119.0,
       "min_price": 1400.0,
       "max_price": 1100000.0
     },
@@ -85,9 +85,9 @@
     },
     {
       "Source_Store": "Nanotek",
-      "total": 1987,
+      "total": 1989,
       "in_stock": 1108,
-      "in_stock_rate": 55.8
+      "in_stock_rate": 55.7
     },
     {
       "Source_Store": "Red Tech",
@@ -109,8 +109,8 @@
     },
     {
       "Source_Store": "Pc Builders",
-      "total": 450,
-      "in_stock": 450,
+      "total": 449,
+      "in_stock": 449,
       "in_stock_rate": 100.0
     },
     {
