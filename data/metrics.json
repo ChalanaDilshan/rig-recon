@@ -1,8 +1,8 @@
 {
-  "total_skus": 9918,
+  "total_skus": 9917,
   "active_stores": 11,
   "total_categories": 10,
-  "in_stock_skus": 5773,
+  "in_stock_skus": 5772,
   "in_stock_rate": 58.2,
   "categories": [
     {
@@ -15,7 +15,7 @@
     {
       "Category": "Laptop",
       "count": 1122,
-      "avg_price": 298752.0,
+      "avg_price": 298746.0,
       "min_price": 800.0,
       "max_price": 2550000.0
     },
@@ -57,7 +57,7 @@
     {
       "Category": "RAM",
       "count": 442,
-      "avg_price": 52196.0,
+      "avg_price": 52212.0,
       "min_price": 1000.0,
       "max_price": 499000.0
     },
@@ -109,14 +109,14 @@
     },
     {
       "Source_Store": "Pc Builders",
-      "total": 449,
-      "in_stock": 449,
+      "total": 450,
+      "in_stock": 450,
       "in_stock_rate": 100.0
     },
     {
       "Source_Store": "Game Street",
-      "total": 431,
-      "in_stock": 431,
+      "total": 429,
+      "in_stock": 429,
       "in_stock_rate": 100.0
     },
     {
