@@ -1,8 +1,8 @@
 {
-  "total_skus": 9930,
+  "total_skus": 9926,
   "active_stores": 11,
   "total_categories": 10,
-  "in_stock_skus": 5783,
+  "in_stock_skus": 5778,
   "in_stock_rate": 58.2,
   "categories": [
     {
@@ -86,7 +86,7 @@
     {
       "Source_Store": "Nanotek",
       "total": 1989,
-      "in_stock": 1106,
+      "in_stock": 1105,
       "in_stock_rate": 55.6
     },
     {
@@ -109,14 +109,14 @@
     },
     {
       "Source_Store": "Pc Builders",
-      "total": 455,
-      "in_stock": 455,
+      "total": 454,
+      "in_stock": 454,
       "in_stock_rate": 100.0
     },
     {
       "Source_Store": "Game Street",
-      "total": 437,
-      "in_stock": 437,
+      "total": 434,
+      "in_stock": 434,
       "in_stock_rate": 100.0
     },
     {
