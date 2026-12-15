@@ -1,8 +1,8 @@
 {
-  "total_skus": 9966,
+  "total_skus": 9965,
   "active_stores": 11,
   "total_categories": 10,
-  "in_stock_skus": 5816,
+  "in_stock_skus": 5815,
   "in_stock_rate": 58.4,
   "categories": [
     {
@@ -15,21 +15,21 @@
     {
       "Category": "Laptop",
       "count": 1122,
-      "avg_price": 298746.0,
+      "avg_price": 298742.0,
       "min_price": 800.0,
       "max_price": 2550000.0
     },
     {
       "Category": "Monitor",
       "count": 801,
-      "avg_price": 111155.0,
+      "avg_price": 111126.0,
       "min_price": 5500.0,
       "max_price": 811000.0
     },
     {
       "Category": "Motherboard",
-      "count": 644,
-      "avg_price": 81099.0,
+      "count": 645,
+      "avg_price": 81384.0,
       "min_price": 3500.0,
       "max_price": 470000.0
     },
@@ -85,8 +85,8 @@
     },
     {
       "Source_Store": "Nanotek",
-      "total": 1991,
-      "in_stock": 1105,
+      "total": 1992,
+      "in_stock": 1106,
       "in_stock_rate": 55.5
     },
     {
@@ -115,8 +115,8 @@
     },
     {
       "Source_Store": "Game Street",
-      "total": 427,
-      "in_stock": 427,
+      "total": 425,
+      "in_stock": 425,
       "in_stock_rate": 100.0
     },
     {
