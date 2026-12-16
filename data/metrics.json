@@ -1,8 +1,8 @@
 {
-  "total_skus": 9964,
+  "total_skus": 9963,
   "active_stores": 11,
   "total_categories": 10,
-  "in_stock_skus": 5811,
+  "in_stock_skus": 5810,
   "in_stock_rate": 58.3,
   "categories": [
     {
@@ -109,8 +109,8 @@
     },
     {
       "Source_Store": "Pc Builders",
-      "total": 499,
-      "in_stock": 499,
+      "total": 498,
+      "in_stock": 498,
       "in_stock_rate": 100.0
     },
     {
