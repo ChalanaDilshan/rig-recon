@@ -14,7 +14,7 @@ Nanotek,Graphics Card,MSI Geforce RTX 5080 16G VENTUS 3X OC,"770,000 LKR",Out of
 Nanotek,Graphics Card,MSI RTX 5060 TI VENTUS 2X OC PLUS 8GB,"285,000 LKR",In Stock,https://www.nanotek.lk/product/msi-rtx-5060-ti-ventus-2x-oc-plus-8gb
 Nanotek,Graphics Card,NVIDIA RTX 2000 Ada Generation 16GB,"515,000 LKR",In Stock,https://www.nanotek.lk/product/nvidia-rtx-2000-ada-generation-16gb
 Nanotek,Graphics Card,MSI GeForce RTX 3060 Ventus 2X OC 12GB GDDR6,"199,000 LKR",In Stock,https://www.nanotek.lk/product/msi-geforce-rtx-3060-ventus-2x-oc-12gb-gddr6
-Nanotek,Graphics Card,MSI GeForce RTX 5090 32G VENTUS 3X OC,"2,305,000 LKR",In Stock,https://www.nanotek.lk/product/msi-geforce-rtx-5090-32g-ventus-3x-oc
+Nanotek,Graphics Card,MSI GeForce RTX 5090 32G VENTUS 3X OC,"2,305,000 LKR",Out of Stock,https://www.nanotek.lk/product/msi-geforce-rtx-5090-32g-ventus-3x-oc
 Nanotek,Graphics Card,AFOX GTX 1650 Super 4GB Dual Fan,"73,000 LKR",In Stock,https://www.nanotek.lk/product/afox-gtx-1650-super-4gb-dual-fan
 Nanotek,Graphics Card,MSI GeForce RTX 5070 12G VENTUS 2X OC,"479,000 LKR",In Stock,https://www.nanotek.lk/product/msi-geforce-rtx-5070-12g-ventus-2x-oc
 Nanotek,Graphics Card,MSI GeForce RTX 5050 8G VENTUS 2X OC,"164,000 LKR",In Stock,https://www.nanotek.lk/product/msi-geforce-rtx-5050-8g-ventus-2x-oc
@@ -93,6 +93,7 @@ Nanotek,Mobile Phones Tablets,Honor X9D 5G,"135,000 LKR149,000 LKR",Out of Stock
 Nanotek,Mobile Phones Tablets,ONEPLUS NORD 5,"199,000 LKR",Out of Stock,https://www.nanotek.lk/product/oneplus-nord-5
 Nanotek,Mobile Phones Tablets,OSCAL PAD 90,"52,500 LKR",Out of Stock,https://www.nanotek.lk/product/oscal-pad-90
 Nanotek,Mobile Phones Tablets,OSCAL PAD 9,"47,500 LKR",Out of Stock,https://www.nanotek.lk/product/oscal-pad-9
+Nanotek,All In One Nuc Systems,MSI EdgeXpert MS-C931 AI Supercomputer NVIDIA DGX Spark NVIDIA GB10,"3,900,000 LKR",ETA 29th December,https://www.nanotek.lk/product/msi-edgexpert-ms-c931-ai-supercomputer-nvidia-dgx-spark-nvidia-gb10
 Nanotek,All In One Nuc Systems,CHUWI COREBOX CWI601 I5 12TH GEN,"205,000 LKR",In Stock,https://www.nanotek.lk/product/chuwi-corebox-cwi601-i5-12th-gen
 Nanotek,All In One Nuc Systems,Chuwi LarkBox X  i3 12th gen,"140,000 LKR",In Stock,https://www.nanotek.lk/product/chuwi-larkbox-x-i3-12th-gen
 Nanotek,All In One Nuc Systems,Lenovo A105 AIO (All In One) Ryzen 5,"285,000 LKR",In Stock,https://www.nanotek.lk/product/lenovo-a105-aio-all-in-one-ryzen-5
@@ -299,7 +300,7 @@ Nanotek,Monitors Monitor Arms,"KOORUI E1512A (MB15B7F) 15.6"" FHD IPS 60HZ Porta
 Nanotek,Monitors Monitor Arms,"KOORUI 27"" 27E6QCA QHD VA 180HZ CURVED GAMING MONITOR","62,500 LKR",Out of Stock,https://www.nanotek.lk/product/koorui-27-27e6qca-qhd-va-180hz-curved-gaming-monitor
 Nanotek,Monitors Monitor Arms,"BENQ 24"" GW2491 FHD 100Hz IPS 99% sRGB","34,000 LKR",Out of Stock,https://www.nanotek.lk/product/benq-24-gw2491-fhd-100hz-ips-99-srgb
 Nanotek,Monitors Monitor Arms,"BENQ 27"" GW2791 FHD 100Hz IPS 99% sRGB","42,000 LKR",Out of Stock,https://www.nanotek.lk/product/benq-27-gw2791-fhd-100hz-ips-99-srgb
-Nanotek,Monitors Monitor Arms,"BENQ 24"" GW2490TC FHD 144Hz IPS 99% sRGB USB-C","56,000 LKR",In Stock,https://www.nanotek.lk/product/benq-24-gw2490tc-fhd-144hz-ips-99-srgb-usb-c
+Nanotek,Monitors Monitor Arms,"BENQ 24"" GW2490TC FHD 144Hz IPS 99% sRGB USB-C","56,000 LKR",Out of Stock,https://www.nanotek.lk/product/benq-24-gw2490tc-fhd-144hz-ips-99-srgb-usb-c
 Nanotek,Monitors Monitor Arms,"BENQ 27"" GW2790TC FHD 144Hz IPS 99% sRGB USB-C","66,000 LKR",In Stock,https://www.nanotek.lk/product/benq-27-gw2790tc-fhd-144hz-ips-99-srgb-usb-c
 Nanotek,Monitors Monitor Arms,"AOC 27"" 27B36XFHD IPS 144Hz MONITOR","42,500 LKR",In Stock,https://www.nanotek.lk/product/aoc-27-27b36xfhd-ips-144hz-monitor
 Nanotek,Monitors Monitor Arms,"MSI PRO MP275Q E14 27"" 144HZ 2K IPS ULTRA SLIM","69,500 LKR",Out of Stock,https://www.nanotek.lk/product/msi-pro-mp275q-e14-27-144hz-2k-ips-ultra-slim
@@ -331,7 +332,7 @@ Nanotek,Processor,AMD Ryzen 9 9950X3D (up to 5.7Ghz 16-cores 32-threads) 128M Ca
 Nanotek,Processor,"INTEL CORE I7 14700F (33M CACHE, UP TO 5.40 GHZ)","109,000 LKR",In Stock,https://www.nanotek.lk/product/intel-core-i7-14700f-33m-cache-up-to-540-ghz
 Nanotek,Processor,AMD Ryzen 5 5500 (up to 4.2Ghz 6-cores 12-threads) 16M Cache,"36,500 LKR",In Stock,https://www.nanotek.lk/product/amd-ryzen-5-5500-up-to-42ghz-6-cores-12-threads-16m-cache
 Nanotek,Processor,AMD RYZEN 5 8500G UP TO 5GHZ 6-CORES 12-THREADS) 22M CACHE,"52,500 LKR",In Stock,https://www.nanotek.lk/product/amd-ryzen-5-8500g-up-to-5ghz-6-cores-12-threads-22m-cache
-Nanotek,Processor,AMD RYZEN 7 5700X (UP TO 4.6GHZ 8-CORES 16-THREADS) 36M CACHE,"59,500 LKR",In Stock,https://www.nanotek.lk/product/amd-ryzen-7-5700x-up-to-46ghz-8-cores-16-threads-36m-cache
+Nanotek,Processor,AMD RYZEN 7 5700X (UP TO 4.6GHZ 8-CORES 16-THREADS) 36M CACHE,"59,500 LKR",Out of Stock,https://www.nanotek.lk/product/amd-ryzen-7-5700x-up-to-46ghz-8-cores-16-threads-36m-cache
 Nanotek,Processor,"Intel Core Ultra 7 270K Plus (36M Cache, up to 5.50 GHz)","119,000 LKR",In Stock,https://www.nanotek.lk/product/intel-core-ultra-7-270k-plus-36m-cache-up-to-550-ghz-1
 Nanotek,Processor,AMD Ryzen 7 7700 (up to 5.3Ghz 8-cores 16-threads) 32M Cache - TRAY,"69,000 LKR",Out of Stock,https://www.nanotek.lk/product/amd-ryzen-7-7700-up-to-53ghz-8-cores-16-threads-32m-cache-tray
 Nanotek,Processor,"Intel Core i3 14100 (12M Cache, up to 4.70 GHz) - Tray","49,000 LKR",In Stock,https://www.nanotek.lk/product/intel-core-i3-14100-12m-cache-up-to-470-ghz-tray
@@ -345,12 +346,12 @@ Nanotek,Processor,AMD Ryzen 5 PRO 8600G up to 5Ghz 6-cores 12-threads) 16M Cache
 Nanotek,Processor,"Intel Core Ultra 7 265K (30M Cache, up to 5.50 GHz)","110,000 LKR",In Stock,https://www.nanotek.lk/product/intel-core-ultra-7-265k-30m-cache-up-to-550-ghz
 Nanotek,Processor,"INTEL CORE I5 14600K (24M CACHE, UP TO 5.30 GHZ)","89,000 LKR",In Stock,https://www.nanotek.lk/product/intel-core-i5-14600k-24m-cache-up-to-530-ghz
 Nanotek,Processor,AMD Ryzen 9 9900X (up to 5.6Ghz 12-cores 24-threads) 64M Cache - Tray,"129,500 LKR",In Stock,https://www.nanotek.lk/product/amd-ryzen-9-9900x-up-to-56ghz-12-cores-24-threads-64m-cache-tray
-Nanotek,Processor,"INTEL CORE I5 14400 (20M CACHE, UP TO 4.70 GHZ)","56,000 LKR",In Stock,https://www.nanotek.lk/product/intel-core-i5-14400-20m-cache-up-to-470-ghz
+Nanotek,Processor,"INTEL CORE I5 14400 (20M CACHE, UP TO 4.70 GHZ)","56,500 LKR",In Stock,https://www.nanotek.lk/product/intel-core-i5-14400-20m-cache-up-to-470-ghz
 Nanotek,Processor,"INTEL CORE I7 14700 (33M CACHE, UP TO 5.40 GHZ)","117,000 LKR",In Stock,https://www.nanotek.lk/product/intel-core-i7-14700-33m-cache-up-to-540-ghz
 Nanotek,Processor,AMD Ryzen 5 9600X (up to 5.4Ghz 6-cores 12-threads) 32M Cache,"72,000 LKR",In Stock,https://www.nanotek.lk/product/amd-ryzen-5-9600x-up-to-54ghz-6-cores-12-threads-32m-cache
 Nanotek,Processor,AMD Ryzen 5 7500F (up to 5.0Ghz 6-cores 12-threads) 32M Cache,"45,000 LKR",In Stock,https://www.nanotek.lk/product/amd-ryzen-5-7500f-up-to-50ghz-6-cores-12-threads-32m-cache
 Nanotek,Processor,AMD Ryzen 7 7800X3D (up to 5Ghz 8-cores 16-threads) 96M AMD V-Cache - Tray,"96,000 LKR",In Stock,https://www.nanotek.lk/product/amd-ryzen-7-7800x3d-up-to-5ghz-8-cores-16-threads-96m-amd-v-cache-tray
-Nanotek,Processor,AMD Ryzen 9 9950X3D2 Dual Edition (Up to 5.6 GHz 16-Cores 32-Threads) 192M Cache,"315,000 LKR",Out of Stock,https://www.nanotek.lk/product/amd-ryzen-9-9950x3d2-dual-edition-up-to-56-ghz-16-cores-32-threads-192m-cache
+Nanotek,Processor,AMD Ryzen 9 9950X3D2 Dual Edition (Up to 5.6 GHz 16-Cores 32-Threads) 192M Cache,"335,000 LKR",Out of Stock,https://www.nanotek.lk/product/amd-ryzen-9-9950x3d2-dual-edition-up-to-56-ghz-16-cores-32-threads-192m-cache
 Nanotek,Processor,AMD Ryzen 7 7700X (up to 5.4Ghz 8-cores 16-threads) 32M Cache - TRAY,"79,500 LKR",In Stock,https://www.nanotek.lk/product/amd-ryzen-7-7700x-up-to-54ghz-8-cores-16-threads-32m-cache-tray
 Nanotek,Processor,AMD Ryzen 5 7600X (up to 5.3Ghz 6-cores 12-threads) 32M Cache,"59,000 LKR",In Stock,https://www.nanotek.lk/product/amd-ryzen-5-7600x-up-to-53ghz-6-cores-12-threads-32m-cache
 Nanotek,Processor,AMD Ryzen 5 5600GT (up to 4.6Ghz 6-cores 12-threads) 16M Cache,"59,500 LKR",In Stock,https://www.nanotek.lk/product/amd-ryzen-5-5600gt-up-to-46ghz-6-cores-12-threads-16m-cache
@@ -364,7 +365,7 @@ Nanotek,Processor,"Intel Core Ultra 5 235 (24M Cache, up to 5.00 GHz)","79,500 L
 Nanotek,Processor,AMD RYZEN 5 5600G (UP TO 4.4GHZ 6-CORES 12-THREADS) 19M CACHE - TRAY,"45,000 LKR",Out of Stock,https://www.nanotek.lk/product/amd-ryzen-5-5600g-up-to-44ghz-6-cores-12-threads-19m-cache-tray
 Nanotek,Processor,"INTEL CORE I7 12700F (25M CACHE, UP TO 4.90 GHZ)","89,500 LKR",Out of Stock,https://www.nanotek.lk/product/intel-core-i7-12700f-25m-cache-up-to-490-ghz
 Nanotek,Processor,"Intel Core Ultra 7 265 (30M Cache, up to 5.30 GHz)","99,000 LKR",Out of Stock,https://www.nanotek.lk/product/intel-core-ultra-7-265-30m-cache-up-to-530-ghz
-Nanotek,Processor,"INTEL CORE I5 12400 (18M CACHE, UP TO 4.40 GHZ)","55,000 LKR",Out of Stock,https://www.nanotek.lk/product/intel-core-i5-12400-18m-cache-up-to-440-ghz-1
+Nanotek,Processor,"INTEL CORE I5 12400 (18M CACHE, UP TO 4.40 GHZ)","55,000 LKR",In Stock,https://www.nanotek.lk/product/intel-core-i5-12400-18m-cache-up-to-440-ghz-1
 Nanotek,Processor,"Intel Core i7 13700F  (30M Cache, up to 5.20 GHz)","89,000 LKR",Out of Stock,https://www.nanotek.lk/product/intel-core-i7-13700f-30m-cache-up-to-520-ghz
 Nanotek,Processor,Amd Ryzen 9 7900X3D (up To 5.6ghz 12-Cores 24-Threads) 128m Cache - Tray,"129,500 LKR",Out of Stock,https://www.nanotek.lk/product/amd-ryzen-9-7900x3d-up-to-56ghz-12-cores-24-threads-128m-cache-tray
 Nanotek,Processor,AMD RYZEN 7 8700G (up to 5.1Ghz 8-cores 16-threads) 24M Cache - TRAY,"85,500 LKR",Out of Stock,https://www.nanotek.lk/product/amd-ryzen-7-8700g-up-to-51ghz-8-cores-16-threads-24m-cache-tray
@@ -438,7 +439,7 @@ Nanotek,Memory Ram,ADDLINK SPIDER S5 16GB 6000MZ DDR5,"92,000 LKR",In Stock,http
 Nanotek,Memory Ram,Corsair Vengeance LPX 16GB 3200Mhz DDR4,"52,000 LKR",In stock,https://www.nanotek.lk/product/corsair-vengeance-lpx-16gb-3200mhz-ddr4
 Nanotek,Memory Ram,CORSAIR VENGEANCE DDR5 16GB 6000MHZ - Intel,"96,000 LKR",In Stock,https://www.nanotek.lk/product/corsair-vengeance-ddr5-16gb-6000mhz-intel
 Nanotek,Memory Ram,ADATA DDR5 32GB 5600MHZ - LAPTOP RAM,"165,000 LKR",Out of Stock,https://www.nanotek.lk/product/adata-ddr5-32gb-5600mhz-laptop-ram
-Nanotek,Memory Ram,CORSAIR VENGEANCE 64GB (2x32GB) DDR5 5600MHz Kit,"359,000 LKR",In Stock,https://www.nanotek.lk/product/corsair-vengeance-64gb-2x32gb-ddr5-5600mhz-kit
+Nanotek,Memory Ram,CORSAIR VENGEANCE 64GB (2x32GB) DDR5 5600MHz Kit,"359,000 LKR",Out of Stock,https://www.nanotek.lk/product/corsair-vengeance-64gb-2x32gb-ddr5-5600mhz-kit
 Nanotek,Memory Ram,TEAM ELITE 16GB DDR5 5600MHZ - LAPTOP RAM,"77,500 LKR",In stock,https://www.nanotek.lk/product/team-elite-16gb-ddr5-5600mhz-laptop-ram
 Nanotek,Memory Ram,CRUCIAL 8GB DDR4 3200MHZ - LAPTOP RAM,"28,500 LKR",In Stock,https://www.nanotek.lk/product/crucial-8gb-ddr4-3200mhz-laptop-ram
 Nanotek,Memory Ram,Corsair Vengeance LPX 8GB 3200Mhz DDR4,"31,500 LKR",In Stock,https://www.nanotek.lk/product/corsair-vengeance-lpx-8gb-3200mhz-ddr4
@@ -455,7 +456,7 @@ Nanotek,Memory Ram,TRANSCEND 8GB DDR4 3200MHZ - LAPTOP RAM,"28,500 LKR",In Stock
 Nanotek,Memory Ram,TEAM TFORCE DELTA RGB 64GB 6000MHZ DDR5 - INTEL KIT,"379,000 LKR",In Stock,https://www.nanotek.lk/product/team-tforce-delta-rgb-64gb-6000mhz-ddr5-intel-kit
 Nanotek,Memory Ram,Adata XPG Gammix 8GB 3200Mhz D35 DDR4,"29,500 LKR",Out of Stock,https://www.nanotek.lk/product/adata-xpg-gammix-8gb-3200mhz-d35-ddr4
 Nanotek,Memory Ram,TEAM TFORCE DELTAα RGB 64GB 6000MHZ DDR5 - AMD KIT,"379,000 LKR",In Stock,https://www.nanotek.lk/product/team-tforce-deltaa-rgb-64gb-6000mhz-ddr5-amd-kit
-Nanotek,Memory Ram,TEAM T-CREATE EXPERT 96GB 6000MHZ DDR5 KIT,"499,000 LKR",In stock,https://www.nanotek.lk/product/team-t-create-expert-96gb-6000mhz-ddr5-kit
+Nanotek,Memory Ram,TEAM T-CREATE EXPERT 96GB 6000MHZ DDR5 KIT,"499,000 LKR",Out of Stock,https://www.nanotek.lk/product/team-t-create-expert-96gb-6000mhz-ddr5-kit
 Nanotek,Memory Ram,TEAM TFORCE DELTA RGB 32GB 5600MHZ DDR5 - INTEL KIT,"179,000 LKR",Out of Stock,https://www.nanotek.lk/product/team-tforce-delta-rgb-32gb-5600mhz-ddr5-intel-kit
 Nanotek,Memory Ram,CORSAIR VENGEANCE RGB 16GB 5600MHZ DDR5 - Intel,"95,000 LKR",Out of Stock,https://www.nanotek.lk/product/corsair-vengeance-rgb-16gb-5600mhz-ddr5-intel
 Nanotek,Memory Ram,TEAM T-Force XTREEM ARGB 32GB 8000MHz DDR5 KIT,"199,000 LKR",Out of Stock,https://www.nanotek.lk/product/team-t-force-xtreem-argb-32gb-8000mhz-ddr5-kit
