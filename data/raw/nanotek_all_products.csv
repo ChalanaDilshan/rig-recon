@@ -191,7 +191,7 @@ Nanotek,Laptop,MSI CYBORG 15 B2RWFKG CORE 7 RTX 5060,"589,000 LKR598,000 LKR",In
 Nanotek,Laptop,ALIENWARE 16 AURORA AC16250 CORE 7 RTX 5060,"595,000 LKR",In Stock,https://www.nanotek.lk/product/alienware-16-aurora-ac16250-core-7-rtx-5060
 Nanotek,Laptop,ASUS Vivobook S 16 S5606CA Intel Ultra 9 285H,"489,000 LKR",In Stock,https://www.nanotek.lk/product/asus-vivobook-s-16-s5606ca-intel-ultra-9-285h
 Nanotek,Laptop,MSI Commercial 14 B1MG Core 5,"309,000 LKR",In Stock,https://www.nanotek.lk/product/msi-commercial-14-b1mg-core-5
-Nanotek,Laptop,LENOVO Thinkpad E14 Gen 7 Ultra 7 255H,"519,000 LKR",In Stock,https://www.nanotek.lk/product/lenovo-thinkpad-e14-gen-7-ultra-7-255h
+Nanotek,Laptop,LENOVO Thinkpad E14 Gen 7 Ultra 7 255H,"519,000 LKR",Out of Stock,https://www.nanotek.lk/product/lenovo-thinkpad-e14-gen-7-ultra-7-255h
 Nanotek,Laptop,LENOVO YOGA 7i 2-in-1 AURA EDITION 14IPH11 Ultra 5 322 OLED,"619,000 LKR",In Stock,https://www.nanotek.lk/product/lenovo-yoga-7i-2-in-1-aura-edition-14iph11-ultra-5-322-oled
 Nanotek,Laptop,Lenovo LOQ Essential 15ARP10E RYZEN 7 + RTX 4050 6GB,"399,000 LKR",In Stock,https://www.nanotek.lk/product/lenovo-loq-essential-15arp10e-ryzen-7-rtx-4050-6gb
 Nanotek,Laptop,LENOVO YOGA SLIM 7i AURA EDITION 14IPH11 Ultra 7 355 OLED,"629,000 LKR",In Stock,https://www.nanotek.lk/product/lenovo-yoga-slim-7i-aura-edition-14iph11-ultra-7-355-oled
@@ -261,31 +261,31 @@ Nanotek,Television Tv,"Samsung 75"" DU7700 Crystal 4K UHD Smart TV","599,000 LKR
 Nanotek,Television Tv,"Samsung 65"" DU7700 Crystal 4K UHD Smart TV","379,000 LKR",Out of Stock,https://www.nanotek.lk/product/samsung-65-du7700-crystal-4k-uhd-smart-tv
 Nanotek,Television Tv,"Samsung 43"" DU7500 Crystal 4K UHD Smart TV","189,000 LKR",Out of Stock,https://www.nanotek.lk/product/samsung-43-du7500-crystal-4k-uhd-smart-tv
 Nanotek,Television Tv,"Samsung 55"" DU7500 Crystal 4K UHD Smart TV","269,000 LKR",Out of Stock,https://www.nanotek.lk/product/samsung-55-du7500-crystal-4k-uhd-smart-tv
-Nanotek,Monitors Monitor Arms,"ASUS ROG Swift OLED PG34WCDM 34"" 240HZ  3440 x 1440 Type-C Monitor","545,000 LKR",In Stock,https://www.nanotek.lk/product/asus-rog-swift-oled-pg34wcdm-34-240hz-3440-x-1440-type-c-monitor
-Nanotek,Monitors Monitor Arms,"ASUS ROG Strix 27” 4K HDR400 USB-C XG27UCS 160Hz 1ms, Fast IPS G-Sync","175,000 LKR",In Stock,https://www.nanotek.lk/product/asus-rog-strix-27-4k-hdr400-usb-c-xg27ucs-160hz-1ms-fast-ips-g-sync
-Nanotek,Monitors Monitor Arms,"ASUS ROG Strix 27” XG27ACMES 2K USB-C 255Hz, 0.3ms, Fast IPS G-Sync","125,000 LKR",In Stock,https://www.nanotek.lk/product/asus-rog-strix-27-xg27acmes-2k-usb-c-255hz-03ms-fast-ips-g-sync
-Nanotek,Monitors Monitor Arms,"Asus ROG Strix 30"" XG309CM 2560x1080 Ultra Wide 220Hz","147,000 LKR",In Stock,https://www.nanotek.lk/product/asus-rog-strix-30-xg309cm-2560x1080-ultra-wide-220hz
+Nanotek,Monitors Monitor Arms,"ASUS ROG Swift OLED PG34WCDM 34"" 240HZ  3440 x 1440 Type-C Monitor","539,000 LKR551,000 LKR",In Stock,https://www.nanotek.lk/product/asus-rog-swift-oled-pg34wcdm-34-240hz-3440-x-1440-type-c-monitor
+Nanotek,Monitors Monitor Arms,"ASUS ROG Strix 27” 4K HDR400 USB-C XG27UCS 160Hz 1ms, Fast IPS G-Sync","171,000 LKR179,000 LKR",In Stock,https://www.nanotek.lk/product/asus-rog-strix-27-4k-hdr400-usb-c-xg27ucs-160hz-1ms-fast-ips-g-sync
+Nanotek,Monitors Monitor Arms,"ASUS ROG Strix 27” XG27ACMES 2K USB-C 255Hz, 0.3ms, Fast IPS G-Sync","123,000 LKR127,000 LKR",In Stock,https://www.nanotek.lk/product/asus-rog-strix-27-xg27acmes-2k-usb-c-255hz-03ms-fast-ips-g-sync
+Nanotek,Monitors Monitor Arms,"Asus ROG Strix 30"" XG309CM 2560x1080 Ultra Wide 220Hz","144,000 LKR150,000 LKR",In Stock,https://www.nanotek.lk/product/asus-rog-strix-30-xg309cm-2560x1080-ultra-wide-220hz
 Nanotek,Monitors Monitor Arms,"ASUS 15.6"" ZenScreen MB169CK IPS 1080P Portable Monitor","44,500 LKR",In Stock,https://www.nanotek.lk/product/asus-156-zenscreen-mb169ck-ips-1080p-portable-monitor
 Nanotek,Monitors Monitor Arms,"ASUS PROART 27"" PA279CRV 4K UHD USB-C WITH PD 96W 99% DCI-P3","219,000 LKR",In stock,https://www.nanotek.lk/product/asus-proart-27-pa279crv-4k-uhd-usb-c-with-pd-96w-99-dci-p3
-Nanotek,Monitors Monitor Arms,"ASUS PROART 32"" PA329CRV 4K UHD USB-C WITH PD 96W 98% DCI-P3","332,500 LKR",In Stock,https://www.nanotek.lk/product/asus-proart-32-pa329crv-4k-uhd-usb-c-with-pd-96w-98-dci-p3
+Nanotek,Monitors Monitor Arms,"ASUS PROART 32"" PA329CRV 4K UHD USB-C WITH PD 96W 98% DCI-P3","327,500 LKR337,500 LKR",In Stock,https://www.nanotek.lk/product/asus-proart-32-pa329crv-4k-uhd-usb-c-with-pd-96w-98-dci-p3
 Nanotek,Monitors Monitor Arms,"ASUS TUF GAMING VG249Q5R 24"""" FHD FAST IPS 200HZ","49,500 LKR",In Stock,https://www.nanotek.lk/product/asus-tuf-gaming-vg249q5r-24-fhd-fast-ips-200hz-1
-Nanotek,Monitors Monitor Arms,"ASUS TUF GAMING VG32AQA1A 32"" HDR VA 170Hz","109,000 LKR",In Stock,https://www.nanotek.lk/product/asus-tuf-gaming-vg32aqa1a-32-hdr-va-170hz
-Nanotek,Monitors Monitor Arms,"ASUS ProArt PA328CGV 32"" 2560 x 1440 165 Hz 100% sRGB Calman Verified, USB-C","239,500 LKR",In Stock,https://www.nanotek.lk/product/asus-proart-pa328cgv-32-2560-x-1440-165-hz-100-srgb-calman-verified-usb-c
+Nanotek,Monitors Monitor Arms,"ASUS TUF GAMING VG32AQA1A 32"" HDR VA 170Hz","107,000 LKR111,000 LKR",In Stock,https://www.nanotek.lk/product/asus-tuf-gaming-vg32aqa1a-32-hdr-va-170hz
+Nanotek,Monitors Monitor Arms,"ASUS ProArt PA328CGV 32"" 2560 x 1440 165 Hz 100% sRGB Calman Verified, USB-C","234,500 LKR244,500 LKR",In Stock,https://www.nanotek.lk/product/asus-proart-pa328cgv-32-2560-x-1440-165-hz-100-srgb-calman-verified-usb-c
 Nanotek,Monitors Monitor Arms,"ASUS 27"" PA278QV 1440P IPS PROART DISPLAY CALMAN VERIFIED PROFESSIONAL MONITOR","122,500 LKR151,000 LKR",In Stock,https://www.nanotek.lk/product/asus-27-pa278qv-1440p-ips-proart-display-calman-verified-professional-monitor
 Nanotek,Monitors Monitor Arms,"ASUS ProArt PA278CGV 27"" IPS 2560 x 1440 144 Hz Calman Verified, USB-C","167,000 LKR",In Stock,https://www.nanotek.lk/product/asus-proart-pa278cgv-27-ips-2560-x-1440-144-hz-calman-verified-usb-c
 Nanotek,Monitors Monitor Arms,"SAMSUNG 27"" ESSENTIAL S3 S30GD LS27D300GAEXXS FHD IPS 100HZ","37,500 LKR42,000 LKR",In Stock,https://www.nanotek.lk/product/samsung-27-essential-s3-s30gd-ls27d300gaexxs-fhd-ips-100hz
 Nanotek,Monitors Monitor Arms,"KOORUI G2511X 25"" IPS FHD 240HZ GAMING MONITOR","44,000 LKR",In Stock,https://www.nanotek.lk/product/koorui-g2511x-25-ips-fhd-240hz-gaming-monitor
 Nanotek,Monitors Monitor Arms,"ASUS TUF GAMING VG27AQ5A 27"" QHD FAST IPS 210HZ","75,000 LKR",Out of Stock,https://www.nanotek.lk/product/asus-tuf-gaming-vg27aq5a-27-qhd-fast-ips-210hz
 Nanotek,Monitors Monitor Arms,"MSI MAG 321UPX 32"" QD-OLED 4K 240HZ GAMING MONITOR","445,000 LKR",In Stock,https://www.nanotek.lk/product/msi-mag-321upx-32-qd-oled-4k-240hz-gaming-monitor
-Nanotek,Monitors Monitor Arms,"ASUS TUF VG34WQ5A 34"" WQHD (3440 x 1440) CURVED VA 200HZ","135,000 LKR",In Stock,https://www.nanotek.lk/product/asus-tuf-vg34wq5a-34-wqhd-3440-x-1440-curved-va-200hz
+Nanotek,Monitors Monitor Arms,"ASUS TUF VG34WQ5A 34"" WQHD (3440 x 1440) CURVED VA 200HZ","133,000 LKR137,000 LKR",In Stock,https://www.nanotek.lk/product/asus-tuf-vg34wq5a-34-wqhd-3440-x-1440-curved-va-200hz
 Nanotek,Monitors Monitor Arms,"ASUS TUF 27"" VG279Q5R FHD IPS 200HZ","62,000 LKR",In Stock,https://www.nanotek.lk/product/asus-tuf-27-vg279q5r-fhd-ips-200hz
-Nanotek,Monitors Monitor Arms,ASUS ROG STRIX 27” XG27ACSR 2K HDR10 USB-C 220Hz IPS,"117,000 LKR",In Stock,https://www.nanotek.lk/product/asus-rog-strix-27-xg27acsr-2k-hdr10-usb-c-220hz-ips
+Nanotek,Monitors Monitor Arms,ASUS ROG STRIX 27” XG27ACSR 2K HDR10 USB-C 220Hz IPS,"116,000 LKR118,000 LKR",In Stock,https://www.nanotek.lk/product/asus-rog-strix-27-xg27acsr-2k-hdr10-usb-c-220hz-ips
 Nanotek,Monitors Monitor Arms,"ASUS 24"" VZ24EHF 100Hz IPS Frameless Monitor","30,000 LKR",in stock,https://www.nanotek.lk/product/asus-24-vz24ehf-100hz-ips-frameless-monitor
 Nanotek,Monitors Monitor Arms,"MSI MAG 341CQP 34"" QD-OLED X28 UWQHD CURVED 280HZ GAMING MONITOR","415,000 LKR",In Stock,https://www.nanotek.lk/product/msi-mag-341cqp-34-qd-oled-x28-uwqhd-curved-280hz-gaming-monitor
 Nanotek,Monitors Monitor Arms,"LENOVO 27"" L27Q-4A QHD IPS 100HZ 99% SRGB","69,000 LKR",In Stock,https://www.nanotek.lk/product/lenovo-27-l27q-4a-qhd-ips-100hz-99-srgb-1
 Nanotek,Monitors Monitor Arms,"Lenovo Legion Pro 34"" 34WD-10 UHD OLED (3440 x 1440) USB-C 240Hz Gaming Monitor","364,000 LKR",In Stock,https://www.nanotek.lk/product/lenovo-legion-pro-34-34wd-10-uhd-oled-3440-x-1440-usb-c-240hz-gaming-monitor
 Nanotek,Monitors Monitor Arms,"Lenovo Legion 27"" 27Q-2c (2560 x 1440) VA Curved 240hz Gaming Monitor","77,500 LKR",in stock,https://www.nanotek.lk/product/lenovo-legion-27-27q-2c-2560-x-1440-va-curved-240hz-gaming-monitor
-Nanotek,Monitors Monitor Arms,"Asus ROG Swift Gaming PG49WCD 49"" QD-OLED (5120x1440) 144Hz 0.03ms G-SYNC","765,000 LKR",In Stock,https://www.nanotek.lk/product/asus-rog-swift-gaming-pg49wcd-49-qd-oled-5120x1440-144hz-003ms-g-sync
+Nanotek,Monitors Monitor Arms,"Asus ROG Swift Gaming PG49WCD 49"" QD-OLED (5120x1440) 144Hz 0.03ms G-SYNC","759,000 LKR771,000 LKR",In Stock,https://www.nanotek.lk/product/asus-rog-swift-gaming-pg49wcd-49-qd-oled-5120x1440-144hz-003ms-g-sync
 Nanotek,Monitors Monitor Arms,"Asus ProArt 24"" PA248QFV 1080P 100Hz Professional Monitor","89,000 LKR",In Stock,https://www.nanotek.lk/product/asus-proart-24-pa248qfv-1080p-100hz-professional-monitor
 Nanotek,Monitors Monitor Arms,"Lenovo Legion Pro 27"" 27UD-10 UHD OLED 4K USB-C 240Hz Gaming Monitor","299,000 LKR",In Stock,https://www.nanotek.lk/product/lenovo-legion-pro-27-27ud-10-uhd-oled-4k-usb-c-240hz-gaming-monitor
 Nanotek,Monitors Monitor Arms,"KOORUI 32"" G3221SC 2K 170Hz 90% DCI-P3 Curved Gaming Monitor","72,500 LKR",In Stock,https://www.nanotek.lk/product/koorui-32-g3221sc-2k-170hz-90-dci-p3-curved-gaming-monitor
@@ -296,7 +296,7 @@ Nanotek,Monitors Monitor Arms,"MSI Gaming MAG401QR 40 "" IPS, 3440x1440 155Hz Ty
 Nanotek,Monitors Monitor Arms,"ASUS TUF Gaming VG30VQL1A 30 Ultra-wide WFHD (2560X1080), 200Hz","120,500 LKR",In stock,https://www.nanotek.lk/product/asus-tuf-gaming-vg30vql1a-30-ultra-wide-wfhd-2560x1080-200hz
 Nanotek,Monitors Monitor Arms,"Asus 24"" VA249HG 99% sRGB 120Hz IPS","34,500 LKR",In Stock,https://www.nanotek.lk/product/asus-24-va249hg-99-srgb-120hz-ips
 Nanotek,Monitors Monitor Arms,"ASUS TUF GAMING 24"" VG249Q3A 180HZ IPS 100% SRGB","55,000 LKR",In Stock,https://www.nanotek.lk/product/asus-tuf-gaming-24-vg249q3a-180hz-ips-100-srgb
-Nanotek,Monitors Monitor Arms,"KOORUI E1512A (MB15B7F) 15.6"" FHD IPS 60HZ Portable Monitor","34,000 LKR",In Stock,https://www.nanotek.lk/product/koorui-e1512a-mb15b7f-156-fhd-ips-60hz-portable-monitor
+Nanotek,Monitors Monitor Arms,"KOORUI E1512A (MB15B7F) 15.6"" FHD IPS 60HZ Portable Monitor","34,000 LKR",Out of Stock,https://www.nanotek.lk/product/koorui-e1512a-mb15b7f-156-fhd-ips-60hz-portable-monitor
 Nanotek,Monitors Monitor Arms,"KOORUI 27"" 27E6QCA QHD VA 180HZ CURVED GAMING MONITOR","62,500 LKR",Out of Stock,https://www.nanotek.lk/product/koorui-27-27e6qca-qhd-va-180hz-curved-gaming-monitor
 Nanotek,Monitors Monitor Arms,"BENQ 24"" GW2491 FHD 100Hz IPS 99% sRGB","34,000 LKR",Out of Stock,https://www.nanotek.lk/product/benq-24-gw2491-fhd-100hz-ips-99-srgb
 Nanotek,Monitors Monitor Arms,"BENQ 27"" GW2791 FHD 100Hz IPS 99% sRGB","42,000 LKR",Out of Stock,https://www.nanotek.lk/product/benq-27-gw2791-fhd-100hz-ips-99-srgb
@@ -305,7 +305,7 @@ Nanotek,Monitors Monitor Arms,"BENQ 27"" GW2790TC FHD 144Hz IPS 99% sRGB USB-C",
 Nanotek,Monitors Monitor Arms,"AOC 27"" 27B36XFHD IPS 144Hz MONITOR","42,500 LKR",In Stock,https://www.nanotek.lk/product/aoc-27-27b36xfhd-ips-144hz-monitor
 Nanotek,Monitors Monitor Arms,"MSI PRO MP275Q E14 27"" 144HZ 2K IPS ULTRA SLIM","69,500 LKR",Out of Stock,https://www.nanotek.lk/product/msi-pro-mp275q-e14-27-144hz-2k-ips-ultra-slim
 Nanotek,Monitors Monitor Arms,"Alienware 39"" AW3926QW 5K 165Hz OLED Gaming Monitor","590,000 LKR",In Stock,https://www.nanotek.lk/product/alienware-39-aw3926qw-5k-165hz-oled-gaming-monitor
-Nanotek,Monitors Monitor Arms,"KOORUI 25"" G2511P 200Hz IPS FHD HDR400 Display, 90% DCI-P3","39,500 LKR",Out of Stock,https://www.nanotek.lk/product/koorui-25-g2511p-200hz-ips-fhd-hdr400-display-90-dci-p3
+Nanotek,Monitors Monitor Arms,"KOORUI 25"" G2511P 200Hz IPS FHD HDR400 Display, 90% DCI-P3","39,500 LKR",In Stock,https://www.nanotek.lk/product/koorui-25-g2511p-200hz-ips-fhd-hdr400-display-90-dci-p3
 Nanotek,Monitors Monitor Arms,Viewsonic XG2737 27” 520Hz  IPS 1080P Gaming Monitor,"189,000 LKR",In stock,https://www.nanotek.lk/product/viewsonic-xg2737-27-520hz-ips-1080p-gaming-monitor
 Nanotek,Monitors Monitor Arms,"MSI MAG 272F X24 27"" (1920 x 1080) 240HZ 0.5MS RAPID IPS ADAPTIVE SYNC GAMING MONITOR","62,000 LKR",In stock,https://www.nanotek.lk/product/msi-mag-272f-x24-27-1920-x-1080-240hz-05ms-rapid-ips-adaptive-sync-gaming-monitor
 Nanotek,Monitors Monitor Arms,"ViewSonic 22"" VA22E2-H 1080P 100Hz VA","25,000 LKR",In Stock,https://www.nanotek.lk/product/viewsonic-22-va22e2-h-1080p-100hz-va
@@ -319,7 +319,7 @@ Nanotek,Monitors Monitor Arms,MSI PRO MP341CQ E12 3440 X 1440 (UWQHD) 120HZ ULTR
 Nanotek,Monitors Monitor Arms,"NORTH BAYOU H100 HEAVY-DUTY SINGLE MONITOR ARM FOR 17""-30""","12,500 LKR",In Stock,https://www.nanotek.lk/product/north-bayou-h100-heavy-duty-single-monitor-arm-for-17-30-1
 Nanotek,Monitors Monitor Arms,"NORTH BAYOU V5 SINGLE-MONITOR DESK MOUNT 17""-32""","12,500 LKR",Out of Stock,https://www.nanotek.lk/product/north-bayou-v5-single-monitor-desk-mount-17-32
 Nanotek,Monitors Monitor Arms,"NORTH BAYOU A3 SINGLE MONITOR DESK MOUNT 17""-32""","12,500 LKR",Out of Stock,https://www.nanotek.lk/product/north-bayou-a3-single-monitor-desk-mount-17-32
-Nanotek,Monitors Monitor Arms,"CORSAIR XENEON ​32UHD144-A 32"" IPS 4K UHD 144HZ REFRESH RATE, HDR600 GAMING MONITOR","289,000 LKR383,500 LKR",In Stock,https://www.nanotek.lk/product/corsair-xeneon-32uhd144-a-32-ips-4k-uhd-144hz-refresh-rate-hdr600-gaming-monitor
+Nanotek,Monitors Monitor Arms,"CORSAIR XENEON ​32UHD144-A 32"" IPS 4K UHD 144HZ REFRESH RATE, HDR600 GAMING MONITOR","289,000 LKR383,500 LKR",Out of Stock,https://www.nanotek.lk/product/corsair-xeneon-32uhd144-a-32-ips-4k-uhd-144hz-refresh-rate-hdr600-gaming-monitor
 Nanotek,Monitors Monitor Arms,"NORTH BAYOU L80 DUAL TRAY DESK MOUNT STAND AND LCD MONITOR MOUNT 17""-32""","59,000 LKR",In Stock,https://www.nanotek.lk/product/north-bayou-l80-dual-tray-desk-mount-stand-and-lcd-monitor-mount-17-32
 Nanotek,Processor,"INTEL CORE I5 12400F (18M CACHE, UP TO 4.40 GHZ)","51,000 LKR",In Stock,https://www.nanotek.lk/product/intel-core-i5-12400f-18m-cache-up-to-440-ghz-1
 Nanotek,Processor,"INTEL CORE I5 14400F (20M CACHE, UP TO 4.70 GHZ)","55,000 LKR",In Stock,https://www.nanotek.lk/product/intel-core-i5-14400f-20m-cache-up-to-470-ghz
@@ -333,7 +333,7 @@ Nanotek,Processor,"INTEL CORE I7 14700F (33M CACHE, UP TO 5.40 GHZ)","109,000 LK
 Nanotek,Processor,AMD Ryzen 5 5500 (up to 4.2Ghz 6-cores 12-threads) 16M Cache,"36,500 LKR",In Stock,https://www.nanotek.lk/product/amd-ryzen-5-5500-up-to-42ghz-6-cores-12-threads-16m-cache
 Nanotek,Processor,AMD RYZEN 5 8500G UP TO 5GHZ 6-CORES 12-THREADS) 22M CACHE,"52,500 LKR",In Stock,https://www.nanotek.lk/product/amd-ryzen-5-8500g-up-to-5ghz-6-cores-12-threads-22m-cache
 Nanotek,Processor,AMD RYZEN 7 5700X (UP TO 4.6GHZ 8-CORES 16-THREADS) 36M CACHE,"61,500 LKR",in stock,https://www.nanotek.lk/product/amd-ryzen-7-5700x-up-to-46ghz-8-cores-16-threads-36m-cache
-Nanotek,Processor,"Intel Core Ultra 7 270K Plus (36M Cache, up to 5.50 GHz)","119,000 LKR",In Stock,https://www.nanotek.lk/product/intel-core-ultra-7-270k-plus-36m-cache-up-to-550-ghz-1
+Nanotek,Processor,"Intel Core Ultra 7 270K Plus (36M Cache, up to 5.50 GHz)","124,000 LKR",In Stock,https://www.nanotek.lk/product/intel-core-ultra-7-270k-plus-36m-cache-up-to-550-ghz-1
 Nanotek,Processor,AMD Ryzen 7 7700 (up to 5.3Ghz 8-cores 16-threads) 32M Cache - TRAY,"69,000 LKR",Out of Stock,https://www.nanotek.lk/product/amd-ryzen-7-7700-up-to-53ghz-8-cores-16-threads-32m-cache-tray
 Nanotek,Processor,"Intel Core i3 14100 (12M Cache, up to 4.70 GHz) - Tray","49,000 LKR",In Stock,https://www.nanotek.lk/product/intel-core-i3-14100-12m-cache-up-to-470-ghz-tray
 Nanotek,Processor,AMD Ryzen 5 3400G (Up To 4.2GHz Cores 4 - Threads 8) 4M Cache,"31,500 LKR",In Stock,https://www.nanotek.lk/product/amd-ryzen-5-3400g-up-to-42ghz-cores-4-threads-8-4m-cache-1
@@ -355,7 +355,7 @@ Nanotek,Processor,AMD Ryzen 9 9950X3D2 Dual Edition (Up to 5.6 GHz 16-Cores 32-T
 Nanotek,Processor,AMD Ryzen 7 7700X (up to 5.4Ghz 8-cores 16-threads) 32M Cache - TRAY,"79,500 LKR",In Stock,https://www.nanotek.lk/product/amd-ryzen-7-7700x-up-to-54ghz-8-cores-16-threads-32m-cache-tray
 Nanotek,Processor,AMD Ryzen 5 7600X (up to 5.3Ghz 6-cores 12-threads) 32M Cache,"59,000 LKR",In Stock,https://www.nanotek.lk/product/amd-ryzen-5-7600x-up-to-53ghz-6-cores-12-threads-32m-cache
 Nanotek,Processor,AMD Ryzen 5 5600GT (up to 4.6Ghz 6-cores 12-threads) 16M Cache,"59,500 LKR",In Stock,https://www.nanotek.lk/product/amd-ryzen-5-5600gt-up-to-46ghz-6-cores-12-threads-16m-cache
-Nanotek,Processor,"Intel Core Ultra 5 245K (24M Cache, up to 5.20 GHz)","69,000 LKR",In Stock,https://www.nanotek.lk/product/intel-core-ultra-5-245k-24m-cache-up-to-520-ghz
+Nanotek,Processor,"Intel Core Ultra 5 245K (24M Cache, up to 5.20 GHz)","69,000 LKR",Out of Stock,https://www.nanotek.lk/product/intel-core-ultra-5-245k-24m-cache-up-to-520-ghz
 Nanotek,Processor,AMD RYZEN 5 7500X3D,"69,500 LKR",In Stock,https://www.nanotek.lk/product/amd-ryzen-5-7500x3d
 Nanotek,Processor,"INTEL CORE I9 14900K (36M CACHE, UP TO 6.00 GHZ)","164,000 LKR",In Stock,https://www.nanotek.lk/product/intel-core-i9-14900k-36m-cache-up-to-600-ghz
 Nanotek,Processor,"INTEL CORE I7 14700K (33M CACHE, UP TO 5.60 GHZ) - TRAY","129,000 LKR",In Stock,https://www.nanotek.lk/product/intel-core-i7-14700k-33m-cache-up-to-560-ghz-tray
