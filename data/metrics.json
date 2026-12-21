@@ -1,8 +1,8 @@
 {
-  "total_skus": 9968,
+  "total_skus": 9967,
   "active_stores": 11,
   "total_categories": 10,
-  "in_stock_skus": 5824,
+  "in_stock_skus": 5822,
   "in_stock_rate": 58.4,
   "categories": [
     {
@@ -14,8 +14,8 @@
     },
     {
       "Category": "Laptop",
-      "count": 1122,
-      "avg_price": 298023.0,
+      "count": 1123,
+      "avg_price": 298359.0,
       "min_price": 800.0,
       "max_price": 2550000.0
     },
@@ -50,7 +50,7 @@
     {
       "Category": "CPU",
       "count": 460,
-      "avg_price": 91318.0,
+      "avg_price": 91313.0,
       "min_price": 1400.0,
       "max_price": 1100000.0
     },
@@ -85,7 +85,7 @@
     },
     {
       "Source_Store": "Nanotek",
-      "total": 1993,
+      "total": 1994,
       "in_stock": 1112,
       "in_stock_rate": 55.8
     },
@@ -115,8 +115,8 @@
     },
     {
       "Source_Store": "Game Street",
-      "total": 428,
-      "in_stock": 428,
+      "total": 426,
+      "in_stock": 426,
       "in_stock_rate": 100.0
     },
     {
