@@ -8,7 +8,7 @@
     "playwright_engines": 5,
     "http_engines": 6,
     "schedule": "Twice Daily at 07:45 AM & 07:45 PM SLST (02:15 & 14:15 UTC)",
-    "last_sync": "2026-12-21 22:16:01"
+    "last_sync": "2026-12-22 09:09:01"
   },
   "scrapers": [
     {
@@ -36,7 +36,7 @@
         "raw_total_bytes": 715671,
         "raw_size_formatted": "698.9 KB",
         "primary_raw_file": "mdcomputers_all_products.csv",
-        "last_scraped": "2026-12-21 22:06"
+        "last_scraped": "2026-12-22 09:00"
       }
     },
     {
@@ -61,10 +61,10 @@
         "max_price_lkr": 3900000.0,
         "avg_price_lkr": 122034.0,
         "raw_file_count": 5,
-        "raw_total_bytes": 407838,
+        "raw_total_bytes": 407842,
         "raw_size_formatted": "398.3 KB",
         "primary_raw_file": "nanotek_all_products.csv",
-        "last_scraped": "2026-12-21 22:08"
+        "last_scraped": "2026-12-22 09:02"
       }
     },
     {
@@ -92,7 +92,7 @@
         "raw_total_bytes": 207301,
         "raw_size_formatted": "202.4 KB",
         "primary_raw_file": "red_tech_all_products.csv",
-        "last_scraped": "2026-12-21 22:06"
+        "last_scraped": "2026-12-22 09:00"
       }
     },
     {
@@ -117,10 +117,10 @@
         "max_price_lkr": 445900.0,
         "avg_price_lkr": 57639.0,
         "raw_file_count": 2,
-        "raw_total_bytes": 135397,
+        "raw_total_bytes": 135417,
         "raw_size_formatted": "132.2 KB",
-        "primary_raw_file": "tulip_all_products.csv",
-        "last_scraped": "2026-12-21 22:06"
+        "primary_raw_file": "tulip_computers_all_products.csv",
+        "last_scraped": "2026-12-22 09:03"
       }
     },
     {
@@ -148,7 +148,7 @@
         "raw_total_bytes": 179874,
         "raw_size_formatted": "175.7 KB",
         "primary_raw_file": "chamacomputers_products.csv",
-        "last_scraped": "2026-12-21 22:06"
+        "last_scraped": "2026-12-22 09:00"
       }
     },
     {
@@ -176,7 +176,7 @@
         "raw_total_bytes": 80336,
         "raw_size_formatted": "78.5 KB",
         "primary_raw_file": "pcbuilders_all_products.csv",
-        "last_scraped": "2026-12-21 22:06"
+        "last_scraped": "2026-12-22 09:00"
       }
     },
     {
@@ -201,10 +201,10 @@
         "max_price_lkr": 0,
         "avg_price_lkr": 0,
         "raw_file_count": 1,
-        "raw_total_bytes": 75525,
-        "raw_size_formatted": "73.8 KB",
+        "raw_total_bytes": 75098,
+        "raw_size_formatted": "73.3 KB",
         "primary_raw_file": "game_street_all_products.csv",
-        "last_scraped": "2026-12-21 22:10"
+        "last_scraped": "2026-12-22 09:00"
       }
     },
     {
@@ -232,7 +232,7 @@
         "raw_total_bytes": 67887,
         "raw_size_formatted": "66.3 KB",
         "primary_raw_file": "techzone_all_products.csv",
-        "last_scraped": "2026-12-21 22:06"
+        "last_scraped": "2026-12-22 09:00"
       }
     },
     {
@@ -260,7 +260,7 @@
         "raw_total_bytes": 29205,
         "raw_size_formatted": "28.5 KB",
         "primary_raw_file": "galle_laptop_all_products.csv",
-        "last_scraped": "2026-12-21 22:06"
+        "last_scraped": "2026-12-22 09:00"
       }
     },
     {
@@ -288,7 +288,7 @@
         "raw_total_bytes": 20854,
         "raw_size_formatted": "20.4 KB",
         "primary_raw_file": "redlinetech_all_products.csv",
-        "last_scraped": "2026-12-21 22:06"
+        "last_scraped": "2026-12-22 09:00"
       }
     },
     {
@@ -316,7 +316,7 @@
         "raw_total_bytes": 9348,
         "raw_size_formatted": "9.1 KB",
         "primary_raw_file": "mskcomputers_all_products.csv",
-        "last_scraped": "2026-12-21 22:06"
+        "last_scraped": "2026-12-22 09:00"
       }
     }
   ]
