@@ -3,12 +3,12 @@
     "total_scrapers": 11,
     "operational_scrapers": 11,
     "operational_rate": 100.0,
-    "total_harvested_skus": 9967,
+    "total_harvested_skus": 9966,
     "total_raw_data_formatted": "1.84 MB",
     "playwright_engines": 5,
     "http_engines": 6,
     "schedule": "Twice Daily at 07:45 AM & 07:45 PM SLST (02:15 & 14:15 UTC)",
-    "last_sync": "2026-12-22 20:35:26"
+    "last_sync": "2026-12-23 08:59:31"
   },
   "scrapers": [
     {
@@ -36,7 +36,7 @@
         "raw_total_bytes": 715671,
         "raw_size_formatted": "698.9 KB",
         "primary_raw_file": "mdcomputers_all_products.csv",
-        "last_scraped": "2026-12-22 20:26"
+        "last_scraped": "2026-12-23 08:50"
       }
     },
     {
@@ -52,19 +52,19 @@
       "is_playwright": false,
       "telemetry": {
         "total_skus": 1994,
-        "in_stock_skus": 1091,
-        "out_of_stock_skus": 903,
-        "in_stock_rate": 54.7,
+        "in_stock_skus": 1112,
+        "out_of_stock_skus": 882,
+        "in_stock_rate": 55.8,
         "market_share_pct": 20.0,
         "categories_count": 10,
         "min_price_lkr": 500.0,
         "max_price_lkr": 3900000.0,
-        "avg_price_lkr": 124068.0,
+        "avg_price_lkr": 122034.0,
         "raw_file_count": 5,
         "raw_total_bytes": 407846,
         "raw_size_formatted": "398.3 KB",
         "primary_raw_file": "nanotek_all_products.csv",
-        "last_scraped": "2026-12-22 20:29"
+        "last_scraped": "2026-12-23 08:53"
       }
     },
     {
@@ -92,7 +92,7 @@
         "raw_total_bytes": 207301,
         "raw_size_formatted": "202.4 KB",
         "primary_raw_file": "red_tech_all_products.csv",
-        "last_scraped": "2026-12-22 20:26"
+        "last_scraped": "2026-12-23 08:50"
       }
     },
     {
@@ -111,7 +111,7 @@
         "in_stock_skus": 892,
         "out_of_stock_skus": 0,
         "in_stock_rate": 100.0,
-        "market_share_pct": 8.9,
+        "market_share_pct": 9.0,
         "categories_count": 10,
         "min_price_lkr": 300.0,
         "max_price_lkr": 445900.0,
@@ -120,7 +120,7 @@
         "raw_total_bytes": 135397,
         "raw_size_formatted": "132.2 KB",
         "primary_raw_file": "tulip_all_products.csv",
-        "last_scraped": "2026-12-22 20:26"
+        "last_scraped": "2026-12-23 08:50"
       }
     },
     {
@@ -148,7 +148,7 @@
         "raw_total_bytes": 179874,
         "raw_size_formatted": "175.7 KB",
         "primary_raw_file": "chamacomputers_products.csv",
-        "last_scraped": "2026-12-22 20:26"
+        "last_scraped": "2026-12-23 08:50"
       }
     },
     {
@@ -176,7 +176,7 @@
         "raw_total_bytes": 80336,
         "raw_size_formatted": "78.5 KB",
         "primary_raw_file": "pcbuilders_all_products.csv",
-        "last_scraped": "2026-12-22 20:26"
+        "last_scraped": "2026-12-23 08:50"
       }
     },
     {
@@ -191,8 +191,8 @@
       "health_score": 100,
       "is_playwright": false,
       "telemetry": {
-        "total_skus": 426,
-        "in_stock_skus": 426,
+        "total_skus": 425,
+        "in_stock_skus": 425,
         "out_of_stock_skus": 0,
         "in_stock_rate": 100.0,
         "market_share_pct": 4.3,
@@ -201,10 +201,10 @@
         "max_price_lkr": 0,
         "avg_price_lkr": 0,
         "raw_file_count": 1,
-        "raw_total_bytes": 75098,
-        "raw_size_formatted": "73.3 KB",
+        "raw_total_bytes": 75359,
+        "raw_size_formatted": "73.6 KB",
         "primary_raw_file": "game_street_all_products.csv",
-        "last_scraped": "2026-12-22 20:26"
+        "last_scraped": "2026-12-23 08:54"
       }
     },
     {
@@ -232,7 +232,7 @@
         "raw_total_bytes": 67887,
         "raw_size_formatted": "66.3 KB",
         "primary_raw_file": "techzone_all_products.csv",
-        "last_scraped": "2026-12-22 20:26"
+        "last_scraped": "2026-12-23 08:50"
       }
     },
     {
@@ -260,7 +260,7 @@
         "raw_total_bytes": 29205,
         "raw_size_formatted": "28.5 KB",
         "primary_raw_file": "galle_laptop_all_products.csv",
-        "last_scraped": "2026-12-22 20:26"
+        "last_scraped": "2026-12-23 08:50"
       }
     },
     {
@@ -288,7 +288,7 @@
         "raw_total_bytes": 20854,
         "raw_size_formatted": "20.4 KB",
         "primary_raw_file": "redlinetech_all_products.csv",
-        "last_scraped": "2026-12-22 20:26"
+        "last_scraped": "2026-12-23 08:50"
       }
     },
     {
@@ -316,7 +316,7 @@
         "raw_total_bytes": 9348,
         "raw_size_formatted": "9.1 KB",
         "primary_raw_file": "mskcomputers_all_products.csv",
-        "last_scraped": "2026-12-22 20:26"
+        "last_scraped": "2026-12-23 08:50"
       }
     }
   ]
