@@ -69,7 +69,7 @@ Nanotek,Apple,"APPLE MACBOOK AIR M5 13"" 24GB 1TB","649,000 LKR",In Stock,https:
 Nanotek,Apple,APPLE MAC MINI M6 24GB 512GB,"609,000 LKR",In Stock,https://www.nanotek.lk/product/apple-mac-mini-m6-24gb-512gb
 Nanotek,Apple,APPLE MAC MINI M6 16GB 256GB,"329,000 LKR",In Stock,https://www.nanotek.lk/product/apple-mac-mini-m6-16gb-256gb
 Nanotek,Apple,APPLE MAC MINI M6 16GB 512GB,"459,000 LKR",In Stock,https://www.nanotek.lk/product/apple-mac-mini-m6-16gb-512gb
-Nanotek,Apple,"APPLE MACBOOK PRO M5 14"" 16GB 1TB","699,000 LKR",In Stock,https://www.nanotek.lk/product/apple-macbook-pro-m5-14-16gb-1tb
+Nanotek,Apple,"APPLE MACBOOK PRO M5 14"" 16GB 1TB","699,000 LKR",Out of Stock,https://www.nanotek.lk/product/apple-macbook-pro-m5-14-16gb-1tb
 Nanotek,Apple,"APPLE MACBOOK AIR M5 15"" 16GB 512GB","579,000 LKR",In Stock,https://www.nanotek.lk/product/apple-macbook-air-m5-15-16gb-512gb
 Nanotek,Apple,"APPLE MACBOOK AIR M5 13"" 16GB 512GB","429,000 LKR",Out of Stock,https://www.nanotek.lk/product/apple-macbook-air-m5-13-16gb-512gb
 Nanotek,Apple,APPLE MAC MINI M4 16GB 512GB,"349,000 LKR",In Stock,https://www.nanotek.lk/product/apple-mac-mini-m4-16gb-512gb
@@ -144,8 +144,8 @@ Nanotek,Laptop,Asus ProArt P16 H7607BA NVIDIA RTX Spark N1X with 6144-core GPU a
 Nanotek,Laptop,ASUS ROG G16 G615LW 2025 Ultra 9 15th GEN 5080,"1,399,000 LKR",In stock,https://www.nanotek.lk/product/asus-rog-g16-g615lw-2025-ultra-9-15th-gen-5080
 Nanotek,Laptop,Asus ProArt P14 H7407BA NVIDIA RTX Spark N1X with 5120-core GPU and 18-core CPU,"1,299,000 LKR",In Stock,https://www.nanotek.lk/product/asus-proart-p14-h7407ba-nvidia-rtx-spark-n1x-with-5120-core-gpu-and-18-core-cpu
 Nanotek,Laptop,ASUS Zenbook DUO UX8407AA Ultra 9 GEN3,"1,129,000 LKR",In Stock,https://www.nanotek.lk/product/asus-zenbook-duo-ux8407aa-ultra-9-gen3-1
+Nanotek,Laptop,ASUS TUF Gaming A16 FA608UM Ryzen 7 RTX 5060,"595,000 LKR",In Stock,https://www.nanotek.lk/product/asus-tuf-gaming-a16-fa608um-ryzen-7-rtx-5060
 Nanotek,Laptop,Asus Expertbook Ultra B9406CAA Ultra X7 358H,"1,099,000 LKR",In Stock,https://www.nanotek.lk/product/asus-expertbook-ultra-b9406caa-ultra-x7-358h
-Nanotek,Laptop,ASUS ROG G16 G615JHR Intel Core i7 14TH RTX 5050 8GB,"629,000 LKR",Out of Stock,https://www.nanotek.lk/product/asus-rog-g16-g615jhr-intel-core-i7-14th-rtx-5050-8gb
 Nanotek,Laptop,ASUS ZENBOOK 14 UM3405GA RYZEN Ai 9 OLED,"469,000 LKR",In Stock,https://www.nanotek.lk/product/asus-zenbook-14-um3405ga-ryzen-ai-9-oled
 Nanotek,Laptop,ASUS EXPERTBOOK P3 G1 P3606CCAP ULTRA 5 225H,"425,000 LKR",In Stock,https://www.nanotek.lk/product/asus-expertbook-p3-g1-p3606ccap-ultra-5-225h
 Nanotek,Laptop,ThinkPad X1 Carbon Gen 14 Aura Edition Core Ultra X7 368H,"1,395,000 LKR",In Stock,https://www.nanotek.lk/product/thinkpad-x1-carbon-gen-14-aura-edition-core-ultra-x7-368h
@@ -156,14 +156,13 @@ Nanotek,Laptop,CHUWI MINIBOOK X CWI558 INTEL U300,"169,000 LKR",In Stock,https:/
 Nanotek,Laptop,Lenovo Ideapad SLIM 3 15IRH10 Core i7 13th GEN H,"295,000 LKR",In Stock,https://www.nanotek.lk/product/lenovo-ideapad-slim-3-15irh10-core-i7-13th-gen-h
 Nanotek,Laptop,CHUWI GTBOOK X CWI624 CORE 7 230H RTX 3050,"345,000 LKR",In Stock,https://www.nanotek.lk/product/chuwi-gtbook-x-cwi624-core-7-230h-rtx-3050
 Nanotek,Laptop,CHUWI RZBOOK PLUS CWI657 RYZEN 5,"142,000 LKR",In Stock,https://www.nanotek.lk/product/chuwi-rzbook-plus-cwi657-ryzen-5
-Nanotek,Laptop,LENOVO Thinkpad E16 GEN3 Ultra 5 225H,"459,000 LKR",Out of stock,https://www.nanotek.lk/product/lenovo-thinkpad-e16-gen3-ultra-5-225h
 Nanotek,Laptop,Asus Vivobook GO 15 E1504FA AMD Ryzen 3 1Y,"178,000 LKR",In Stock,https://www.nanotek.lk/product/asus-vivobook-go-15-e1504fa-amd-ryzen-3-1y
 Nanotek,Laptop,ASUS TUF GAMING A16 FA607NUG Ryzen 7 RTX 4050 6GB,"479,000 LKR",In Stock,https://www.nanotek.lk/product/asus-tuf-gaming-a16-fa607nug-ryzen-7-rtx-4050-6gb
-Nanotek,Laptop,ASUS TUF Gaming A16 FA608PM Ryzen 9 RTX 5060,"649,000 LKR",Out of Stock,https://www.nanotek.lk/product/asus-tuf-gaming-a16-fa608pm-ryzen-9-rtx-5060
 Nanotek,Laptop,ACER ASPIRE LITE 15 AMD RYZEN 7,"254,000 LKR",In Stock,https://www.nanotek.lk/product/acer-aspire-lite-15-amd-ryzen-7
 Nanotek,Laptop,LENOVO LEGION PRO 5 16AFR10 Ryzen 9 RTX 5070,"889,000 LKR",In Stock,https://www.nanotek.lk/product/lenovo-legion-pro-5-16afr10-ryzen-9-rtx-5070
 Nanotek,Laptop,CHUWI HI10 MAX CWI639 2IN1 ULTRA 5 125U,"245,000 LKR",In Stock,https://www.nanotek.lk/product/chuwi-hi10-max-cwi639-2in1-ultra-5-125u
 Nanotek,Laptop,ASUS TUF GAMING A15 (2026) FA506NCQ RYZEN 7 RTX 3050,"389,000 LKR",In stock,https://www.nanotek.lk/product/asus-tuf-gaming-a15-2026-fa506ncq-ryzen-7-rtx-3050
+Nanotek,Laptop,LENOVO Legion 5 15IRX10 Intel Core i9 RTX 5070 - 16GB,"699,000 LKR","In Stock ""Display Unit""",https://www.nanotek.lk/product/lenovo-legion-5-15irx10-intel-core-i9-rtx-5070-16gb
 Nanotek,Laptop,ASUS ROG G16 G614PP 2025 Ryzen 9 8000 series RTX 5070,"829,000 LKR",In Stock,https://www.nanotek.lk/product/asus-rog-g16-g614pp-2025-ryzen-9-8000-series-rtx-5070
 Nanotek,Laptop,ASUS TUF F16 FX608JMI I7 14650HX RTX 5060,"629,000 LKR",In Stock,https://www.nanotek.lk/product/asus-tuf-f16-fx608jmi-i7-14650hx-rtx-5060
 Nanotek,Laptop,ASUS TUF GAMING A15 FA506NCG RYZEN 7 8000 SERIES RTX 3050,"425,000 LKR",In stock,https://www.nanotek.lk/product/asus-tuf-gaming-a15-fa506ncg-ryzen-7-8000-series-rtx-3050
@@ -185,18 +184,19 @@ Nanotek,Laptop,MSI CYBORG 15 BLACK EDITION A13UDX i7 13TH GEN RTX 3050 6GB,"369,
 Nanotek,Laptop,Lenovo ThinkBook 14x ILL Ultra 7 256V,"495,000 LKR",In Stock,https://www.nanotek.lk/product/lenovo-thinkbook-14x-ill-ultra-7-256v
 Nanotek,Laptop,LENOVO YOGA 7 2IN1 14AGP11 RYZEN Ai 7 16GB OLED,"595,000 LKR",In Stock,https://www.nanotek.lk/product/lenovo-yoga-7-2in1-14agp11-ryzen-ai-7-16gb-oled
 Nanotek,Laptop,Lenovo LOQ 15AHP11 Ryzen 7 RTX 5050,"549,000 LKR",In Stock,https://www.nanotek.lk/product/lenovo-loq-15ahp11-ryzen-7-rtx-5050
-Nanotek,Laptop,DELL VOSTRO 3530 I7 13TH NVIDIA MX550,"232,000 LKR250,000 LKR",In Stock - Display Unit,https://www.nanotek.lk/product/dell-vostro-3530-i7-13th-nvidia-mx550
 Nanotek,Laptop,MSI Katana A15 AI B8VE Ryzen 7 RTX 4050,"495,000 LKR502,500 LKR",In Stock,https://www.nanotek.lk/product/msi-katana-a15-ai-b8ve-ryzen-7-rtx-4050
 Nanotek,Laptop,MSI CYBORG 15 B2RWEKG CORE 7  RTX 5050,"539,000 LKR548,000 LKR",In Stock,https://www.nanotek.lk/product/msi-cyborg-15-b2rwekg-core-7-rtx-5050
 Nanotek,Laptop,MSI CYBORG 15 B2RWFKG CORE 7 RTX 5060,"589,000 LKR598,000 LKR",In Stock,https://www.nanotek.lk/product/msi-cyborg-15-b2rwfkg-core-7-rtx-5060
 Nanotek,Laptop,ALIENWARE 16 AURORA AC16250 CORE 7 RTX 5060,"595,000 LKR",In Stock,https://www.nanotek.lk/product/alienware-16-aurora-ac16250-core-7-rtx-5060
 Nanotek,Laptop,ASUS Vivobook S 16 S5606CA Intel Ultra 9 285H,"489,000 LKR",In Stock,https://www.nanotek.lk/product/asus-vivobook-s-16-s5606ca-intel-ultra-9-285h
 Nanotek,Laptop,MSI Commercial 14 B1MG Core 5,"309,000 LKR",In Stock,https://www.nanotek.lk/product/msi-commercial-14-b1mg-core-5
-Nanotek,Laptop,LENOVO Thinkpad E14 Gen 7 Ultra 7 255H,"519,000 LKR",Out of Stock,https://www.nanotek.lk/product/lenovo-thinkpad-e14-gen-7-ultra-7-255h
 Nanotek,Laptop,LENOVO YOGA 7i 2-in-1 AURA EDITION 14IPH11 Ultra 5 322 OLED,"619,000 LKR",In Stock,https://www.nanotek.lk/product/lenovo-yoga-7i-2-in-1-aura-edition-14iph11-ultra-5-322-oled
 Nanotek,Laptop,Lenovo LOQ Essential 15ARP10E RYZEN 7 + RTX 4050 6GB,"399,000 LKR",In Stock,https://www.nanotek.lk/product/lenovo-loq-essential-15arp10e-ryzen-7-rtx-4050-6gb
 Nanotek,Laptop,LENOVO YOGA SLIM 7i AURA EDITION 14IPH11 Ultra 7 355 OLED,"629,000 LKR",In Stock,https://www.nanotek.lk/product/lenovo-yoga-slim-7i-aura-edition-14iph11-ultra-7-355-oled
 Nanotek,Laptop,LENOVO LOQ 15IRX10 I7 13TH GEN HX + RTX 5050 8GB,"510,000 LKR",In stock,https://www.nanotek.lk/product/lenovo-loq-15irx10-i7-13th-gen-hx-rtx-5050-8gb
+Nanotek,Laptop,Asus Vivobook GO 15 E1504FA AMD Ryzen 3,"192,000 LKR",In Stock,https://www.nanotek.lk/product/asus-vivobook-go-15-e1504fa-amd-ryzen-3-1
+Nanotek,Laptop,ASUS VIVOBOOK 14 FLIP TP3407SA Ultra 7 16GB 1TB,"425,000 LKR",Out of Stock,https://www.nanotek.lk/product/asus-vivobook-14-flip-tp3407sa-ultra-7-16gb-1tb-1
+Nanotek,Laptop,LENOVO Thinkpad E16 GEN3 Ultra 7 255H,"579,000 LKR",In Stock,https://www.nanotek.lk/product/lenovo-thinkpad-e16-gen3-ultra-7-255h
 Nanotek,Power Banks Laptop Bags Accessories,UGREEN 10000MAH 55W NEXODE PRO MINI POWER BANK WITH BUILT IN C CABLE – PB727 – 75701B,"12,500 LKR",In Stock,https://www.nanotek.lk/product/ugreen-10000mah-55w-nexode-pro-mini-power-bank-with-built-in-c-cable-pb727-75701b
 Nanotek,Power Banks Laptop Bags Accessories,UGREEN MULTI-FUNCTIONAL STORAGE BAG – LP139 – 50147,"4,000 LKR",In Stock,https://www.nanotek.lk/product/ugreen-multi-functional-storage-bag-lp139-50147
 Nanotek,Power Banks Laptop Bags Accessories,UGREEN 10000MAH 45W NEXODE WAVY BUILT-IN CABLE POWER BANK – PB603 – 95294B,"17,500 LKR",In Stock,https://www.nanotek.lk/product/ugreen-10000mah-45w-nexode-wavy-built-in-cable-power-bank-pb603-95294b
@@ -205,7 +205,7 @@ Nanotek,Power Banks Laptop Bags Accessories,ANKER EUFY C10 ROBOT VACUUM WITH AUT
 Nanotek,Power Banks Laptop Bags Accessories,"ANKER ZOLO POWER BANK A110LH12 (10K, 35W, BUILT-IN DUAL USB-C CABLES)","10,500 LKR",In Stock,https://www.nanotek.lk/product/anker-zolo-power-bank-a110lh12-10k-35w-built-in-dual-usb-c-cables
 Nanotek,Power Banks Laptop Bags Accessories,ANKER A1384H11 20000MAH 30W POWER BANK,"14,000 LKR",In Stock,https://www.nanotek.lk/product/anker-a1384h11-20000mah-30w-power-bank
 Nanotek,Power Banks Laptop Bags Accessories,ANKER NANO POWER BANK 5000MAH 22.5W FOLDABLE USB-C CONNECTOR - A1653H11,"10,000 LKR",In Stock,https://www.nanotek.lk/product/anker-nano-power-bank-5000mah-225w-foldable-usb-c-connector-a1653h11
-Nanotek,Power Banks Laptop Bags Accessories,"ANKER ZOLO POWER BANK A110MH12 (20K, 45W BUILT-IN DUAL USB-C CABLES)","14,000 LKR",In Stock,https://www.nanotek.lk/product/anker-zolo-power-bank-a110mh12-20k-45w-built-in-dual-usb-c-cables
+Nanotek,Power Banks Laptop Bags Accessories,"ANKER ZOLO POWER BANK A110MH12 (20K, 45W BUILT-IN DUAL USB-C CABLES)","14,000 LKR",Out of Stock,https://www.nanotek.lk/product/anker-zolo-power-bank-a110mh12-20k-45w-built-in-dual-usb-c-cables
 Nanotek,Power Banks Laptop Bags Accessories,ARCTIC SUMMAIR 2GO HANDHELD FAN,"6,000 LKR",In Stock,https://www.nanotek.lk/product/arctic-summair-2go-handheld-fan
 Nanotek,Power Banks Laptop Bags Accessories,ANKER A1695H11 25000MAH 165W POWER BANK,"27,500 LKR",In Stock,https://www.nanotek.lk/product/anker-a1695h11-25000mah-165w-power-bank
 Nanotek,Power Banks Laptop Bags Accessories,SHARGE P3 FLOW 3 10000MAH - 45W,"7,000 LKR",In Stock,https://www.nanotek.lk/product/sharge-p3-flow-3-10000mah-45w
@@ -332,7 +332,7 @@ Nanotek,Processor,AMD Ryzen 9 9950X3D (up to 5.7Ghz 16-cores 32-threads) 128M Ca
 Nanotek,Processor,"INTEL CORE I7 14700F (33M CACHE, UP TO 5.40 GHZ)","109,000 LKR",In Stock,https://www.nanotek.lk/product/intel-core-i7-14700f-33m-cache-up-to-540-ghz
 Nanotek,Processor,AMD Ryzen 5 5500 (up to 4.2Ghz 6-cores 12-threads) 16M Cache,"36,500 LKR",In Stock,https://www.nanotek.lk/product/amd-ryzen-5-5500-up-to-42ghz-6-cores-12-threads-16m-cache
 Nanotek,Processor,AMD RYZEN 5 8500G UP TO 5GHZ 6-CORES 12-THREADS) 22M CACHE,"52,500 LKR",In Stock,https://www.nanotek.lk/product/amd-ryzen-5-8500g-up-to-5ghz-6-cores-12-threads-22m-cache
-Nanotek,Processor,AMD RYZEN 7 5700X (UP TO 4.6GHZ 8-CORES 16-THREADS) 36M CACHE,"61,500 LKR",in stock,https://www.nanotek.lk/product/amd-ryzen-7-5700x-up-to-46ghz-8-cores-16-threads-36m-cache
+Nanotek,Processor,AMD RYZEN 7 5700X (UP TO 4.6GHZ 8-CORES 16-THREADS) 36M CACHE,"61,500 LKR",Out of Stock,https://www.nanotek.lk/product/amd-ryzen-7-5700x-up-to-46ghz-8-cores-16-threads-36m-cache
 Nanotek,Processor,"Intel Core Ultra 7 270K Plus (36M Cache, up to 5.50 GHz)","124,000 LKR",In Stock,https://www.nanotek.lk/product/intel-core-ultra-7-270k-plus-36m-cache-up-to-550-ghz-1
 Nanotek,Processor,AMD Ryzen 7 7700 (up to 5.3Ghz 8-cores 16-threads) 32M Cache - TRAY,"69,000 LKR",Out of Stock,https://www.nanotek.lk/product/amd-ryzen-7-7700-up-to-53ghz-8-cores-16-threads-32m-cache-tray
 Nanotek,Processor,"Intel Core i3 14100 (12M Cache, up to 4.70 GHz) - Tray","49,000 LKR",In Stock,https://www.nanotek.lk/product/intel-core-i3-14100-12m-cache-up-to-470-ghz-tray
