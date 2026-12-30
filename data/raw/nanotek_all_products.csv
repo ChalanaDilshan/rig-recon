@@ -9,14 +9,14 @@ Nanotek,Graphics Card,ZOTAC GAMING GeForce RTX 5060 Ti 8GB Twin Edge,"275,000 LK
 Nanotek,Graphics Card,MSI RTX 3050 VENTUS 2X E OC 6GB,"129,500 LKR",In Stock,https://www.nanotek.lk/product/msi-rtx-3050-ventus-2x-e-oc-6gb
 Nanotek,Graphics Card,MSI RTX 5080 Gaming Trio OC 16GB GDDR7X,"949,000 LKR",In Stock,https://www.nanotek.lk/product/msi-rtx-5080-gaming-trio-oc-16gb-gddr7x
 Nanotek,Graphics Card,ANTEC DAGGER ARGB GPU HOLDER,"8,500 LKR",In Stock,https://www.nanotek.lk/product/antec-dagger-argb-gpu-holder
-Nanotek,Graphics Card,MSI GeForce RTX 5070 Ti 16G GAMING TRIO OC,"699,000 LKR",In Stock,https://www.nanotek.lk/product/msi-geforce-rtx-5070-ti-16g-gaming-trio-oc-1
+Nanotek,Graphics Card,MSI GeForce RTX 5070 Ti 16G GAMING TRIO OC,"699,000 LKR",Out of Stock,https://www.nanotek.lk/product/msi-geforce-rtx-5070-ti-16g-gaming-trio-oc-1
 Nanotek,Graphics Card,MSI RTX 5060 TI VENTUS 2X OC PLUS 8GB,"285,000 LKR",In Stock,https://www.nanotek.lk/product/msi-rtx-5060-ti-ventus-2x-oc-plus-8gb
 Nanotek,Graphics Card,NVIDIA RTX 2000 Ada Generation 16GB,"515,000 LKR",In Stock,https://www.nanotek.lk/product/nvidia-rtx-2000-ada-generation-16gb
 Nanotek,Graphics Card,ZOTAC GAMING GeForce RTX 5060 Ti 8GB AMP,"285,000 LKR",In Stock,https://www.nanotek.lk/product/zotac-gaming-geforce-rtx-5060-ti-8gb-amp
 Nanotek,Graphics Card,MSI GeForce RTX 3060 Ventus 2X OC 12GB GDDR6,"199,000 LKR",In Stock,https://www.nanotek.lk/product/msi-geforce-rtx-3060-ventus-2x-oc-12gb-gddr6
 Nanotek,Graphics Card,MSI GEFORCE RTX 3050 VENTUS 2X XS 8G OC,"137,500 LKR",In Stock,https://www.nanotek.lk/product/msi-geforce-rtx-3050-ventus-2x-xs-8g-oc
 Nanotek,Graphics Card,AFOX GTX 1650 Super 4GB Dual Fan,"73,000 LKR",In Stock,https://www.nanotek.lk/product/afox-gtx-1650-super-4gb-dual-fan
-Nanotek,Graphics Card,MSI GeForce RTX 5070 12G VENTUS 2X OC,"479,000 LKR",In Stock,https://www.nanotek.lk/product/msi-geforce-rtx-5070-12g-ventus-2x-oc
+Nanotek,Graphics Card,MSI GeForce RTX 5070 12G VENTUS 2X OC,"479,000 LKR",Out of Stock,https://www.nanotek.lk/product/msi-geforce-rtx-5070-12g-ventus-2x-oc
 Nanotek,Graphics Card,MSI GeForce RTX 5050 8G VENTUS 2X OC,"164,000 LKR",In Stock,https://www.nanotek.lk/product/msi-geforce-rtx-5050-8g-ventus-2x-oc
 Nanotek,Graphics Card,ASUS DUAL GEFORCE RTX 3050 OC EDITION 6GB GDDR6,"110,000 LKR",Out of stock,https://www.nanotek.lk/product/asus-dual-geforce-rtx-3050-oc-edition-6gb-gddr6-1
 Nanotek,Graphics Card,MSI GeForce RTX 5060 Ti 8G SHADOW 2X OC PLUS,"223,000 LKR",Out of Stock,https://www.nanotek.lk/product/msi-geforce-rtx-5060-ti-8g-shadow-2x-oc-plus
@@ -67,7 +67,7 @@ Nanotek,Apple,70W USB-C Power Adapter,"29,500 LKR",In Stock,https://www.nanotek.
 Nanotek,Apple,"APPLE MACBOOK PRO M6 14"" 24GB 1TB","859,000 LKR",In Stock,https://www.nanotek.lk/product/apple-macbook-pro-m6-14-24gb-1tb
 Nanotek,Apple,"APPLE MACBOOK AIR M5 13"" 24GB 1TB","649,000 LKR",In Stock,https://www.nanotek.lk/product/apple-macbook-air-m5-13-24gb-1tb
 Nanotek,Apple,APPLE MAC MINI M6 24GB 512GB,"609,000 LKR",In Stock,https://www.nanotek.lk/product/apple-mac-mini-m6-24gb-512gb
-Nanotek,Apple,APPLE MAC MINI M6 16GB 256GB,"329,000 LKR",In Stock,https://www.nanotek.lk/product/apple-mac-mini-m6-16gb-256gb
+Nanotek,Apple,APPLE MAC MINI M6 16GB 256GB,"329,000 LKR",ETA 7TH OF JANUARY,https://www.nanotek.lk/product/apple-mac-mini-m6-16gb-256gb
 Nanotek,Apple,APPLE MAC MINI M6 16GB 512GB,"459,000 LKR",In Stock,https://www.nanotek.lk/product/apple-mac-mini-m6-16gb-512gb
 Nanotek,Apple,APPLE MAC MINI M4 16GB 512GB,"349,000 LKR",In Stock,https://www.nanotek.lk/product/apple-mac-mini-m4-16gb-512gb
 Nanotek,Apple,ACASIS 10GBPS MAC MINI M4 DOCK & DUAL BAY SSD ENCLOSURE - M001,"36,000 LKR",In Stock,https://www.nanotek.lk/product/acasis-10gbps-mac-mini-m4-dock-dual-bay-ssd-enclosure-m001
@@ -148,7 +148,7 @@ Nanotek,Laptop,ASUS TUF Gaming A16 FA608UM Ryzen 7 RTX 5060,"575,000 LKR",In Sto
 Nanotek,Laptop,Asus Expertbook Ultra B9406CAA Ultra X7 358H,"1,099,000 LKR",In Stock,https://www.nanotek.lk/product/asus-expertbook-ultra-b9406caa-ultra-x7-358h
 Nanotek,Laptop,ASUS ZENBOOK 14 UM3405GA RYZEN Ai 9 OLED,"469,000 LKR",In Stock,https://www.nanotek.lk/product/asus-zenbook-14-um3405ga-ryzen-ai-9-oled
 Nanotek,Laptop,ThinkPad X1 Carbon Gen 14 Aura Edition Core Ultra X7 368H,"1,395,000 LKR",In Stock,https://www.nanotek.lk/product/thinkpad-x1-carbon-gen-14-aura-edition-core-ultra-x7-368h
-Nanotek,Laptop,ASUS VIVOBOOK 15 F1504MA CORE 5 315,"225,000 LKR",In Stock,https://www.nanotek.lk/product/asus-vivobook-15-f1504ma-core-5-315
+Nanotek,Laptop,ASUS VIVOBOOK 15 F1504MA CORE 5 315,"225,000 LKR",Out of Stock,https://www.nanotek.lk/product/asus-vivobook-15-f1504ma-core-5-315
 Nanotek,Laptop,LENOVO IDEAPAD SLIM 3 15AMN8 RYZEN 5,"245,000 LKR",In Stock,https://www.nanotek.lk/product/lenovo-ideapad-slim-3-15amn8-ryzen-5
 Nanotek,Laptop,Asus Vivobook GO 15 E1504FA AMD Ryzen 5 2Y,"225,000 LKR",In Stock,https://www.nanotek.lk/product/asus-vivobook-go-15-e1504fa-amd-ryzen-5-2y
 Nanotek,Laptop,CHUWI MINIBOOK X CWI558 INTEL U300,"169,000 LKR",In Stock,https://www.nanotek.lk/product/chuwi-minibook-x-cwi558-intel-u300
@@ -265,7 +265,7 @@ Nanotek,Monitors Monitor Arms,"KOORUI 24"" G2421V IPS 2K 180HZ GAMING MONITOR","
 Nanotek,Monitors Monitor Arms,"KOORUI 27"" 27E6CA FHD 180HZ VA CURVED GAMING MONITOR","55,000 LKR",In Stock,https://www.nanotek.lk/product/koorui-27-27e6ca-fhd-180hz-va-curved-gaming-monitor
 Nanotek,Monitors Monitor Arms,"KOORUI 27"" G2711V FHD 180HZ IPS GAMING MONITOR","47,500 LKR",In Stock,https://www.nanotek.lk/product/koorui-27-g2711v-fhd-180hz-ips-gaming-monitor
 Nanotek,Monitors Monitor Arms,"KOORUI 27"" G2711X FHD 240HZ IPS GAMING MONITOR","54,000 LKR",In Stock,https://www.nanotek.lk/product/koorui-27-g2711x-fhd-240hz-ips-gaming-monitor
-Nanotek,Monitors Monitor Arms,"ASUS ROG Swift OLED PG34WCDM 34"" 240HZ  3440 x 1440 Type-C Monitor","539,000 LKR551,000 LKR",In Stock,https://www.nanotek.lk/product/asus-rog-swift-oled-pg34wcdm-34-240hz-3440-x-1440-type-c-monitor
+Nanotek,Monitors Monitor Arms,"ASUS ROG Swift OLED PG34WCDM 34"" 240HZ  3440 x 1440 Type-C Monitor","539,000 LKR551,000 LKR",Out of Stock,https://www.nanotek.lk/product/asus-rog-swift-oled-pg34wcdm-34-240hz-3440-x-1440-type-c-monitor
 Nanotek,Monitors Monitor Arms,"ASUS ROG Strix 27” 4K HDR400 USB-C XG27UCS 160Hz 1ms, Fast IPS G-Sync","171,000 LKR179,000 LKR",In Stock,https://www.nanotek.lk/product/asus-rog-strix-27-4k-hdr400-usb-c-xg27ucs-160hz-1ms-fast-ips-g-sync
 Nanotek,Monitors Monitor Arms,"ASUS ROG Strix 27” XG27ACMES 2K USB-C 255Hz, 0.3ms, Fast IPS G-Sync","123,000 LKR127,000 LKR",In Stock,https://www.nanotek.lk/product/asus-rog-strix-27-xg27acmes-2k-usb-c-255hz-03ms-fast-ips-g-sync
 Nanotek,Monitors Monitor Arms,"Asus ROG Strix 30"" XG309CM 2560x1080 Ultra Wide 220Hz","144,000 LKR150,000 LKR",In Stock,https://www.nanotek.lk/product/asus-rog-strix-30-xg309cm-2560x1080-ultra-wide-220hz
@@ -332,7 +332,7 @@ Nanotek,Processor,"INTEL CORE I7 14700F (33M CACHE, UP TO 5.40 GHZ)","109,000 LK
 Nanotek,Processor,AMD Ryzen 5 5500 (up to 4.2Ghz 6-cores 12-threads) 16M Cache,"36,500 LKR",In Stock,https://www.nanotek.lk/product/amd-ryzen-5-5500-up-to-42ghz-6-cores-12-threads-16m-cache
 Nanotek,Processor,AMD RYZEN 5 8500G UP TO 5GHZ 6-CORES 12-THREADS) 22M CACHE,"52,500 LKR",In Stock,https://www.nanotek.lk/product/amd-ryzen-5-8500g-up-to-5ghz-6-cores-12-threads-22m-cache
 Nanotek,Processor,"Intel Core Ultra 7 270K Plus (36M Cache, up to 5.50 GHz)","124,000 LKR",In Stock,https://www.nanotek.lk/product/intel-core-ultra-7-270k-plus-36m-cache-up-to-550-ghz-1
-Nanotek,Processor,AMD Ryzen 7 7700 (up to 5.3Ghz 8-cores 16-threads) 32M Cache - TRAY,"79,000 LKR",In Stock,https://www.nanotek.lk/product/amd-ryzen-7-7700-up-to-53ghz-8-cores-16-threads-32m-cache-tray
+Nanotek,Processor,AMD Ryzen 7 7700 (up to 5.3Ghz 8-cores 16-threads) 32M Cache - TRAY,"79,000 LKR",Out of Stock,https://www.nanotek.lk/product/amd-ryzen-7-7700-up-to-53ghz-8-cores-16-threads-32m-cache-tray
 Nanotek,Processor,"Intel Core i3 14100 (12M Cache, up to 4.70 GHz) - Tray","49,000 LKR",In Stock,https://www.nanotek.lk/product/intel-core-i3-14100-12m-cache-up-to-470-ghz-tray
 Nanotek,Processor,"INTEL CORE I5 12400 (18M CACHE, UP TO 4.40 GHZ)","55,000 LKR",In Stock,https://www.nanotek.lk/product/intel-core-i5-12400-18m-cache-up-to-440-ghz-1
 Nanotek,Processor,AMD Ryzen 5 3400G (Up To 4.2GHz Cores 4 - Threads 8) 4M Cache,"25,500 LKR",In Stock,https://www.nanotek.lk/product/amd-ryzen-5-3400g-up-to-42ghz-cores-4-threads-8-4m-cache-1
@@ -436,7 +436,7 @@ Nanotek,Memory Ram,Team TFORCE VULCAN Z 16GB 3200MHZ DDR4,"50,000 LKR",In Stock,
 Nanotek,Memory Ram,CORSAIR VENGEANCE DDR5 8GB 5200MHZ - INTEL,"57,000 LKR",In Stock,https://www.nanotek.lk/product/corsair-vengeance-ddr5-8gb-5200mhz-intel
 Nanotek,Memory Ram,KINGSTON FURY BEAST 16GB 3200MHZ DDR4 - DESKTOP RAM,"49,500 LKR",In Stock,https://www.nanotek.lk/product/kingston-fury-beast-16gb-3200mhz-ddr4-desktop-ram
 Nanotek,Memory Ram,TEAM T-CREATE EXPERT 48GB (24X2) 6000MHZ,"299,000 LKR",In Stock,https://www.nanotek.lk/product/team-t-create-expert-48gb-24x2-6000mhz
-Nanotek,Memory Ram,ADDLINK SPIDER S5 16GB 6000MZ DDR5,"92,000 LKR",In Stock,https://www.nanotek.lk/product/addlink-spider-s5-16gb-6000mz-ddr5
+Nanotek,Memory Ram,ADDLINK SPIDER S5 16GB 6000MZ DDR5,"92,000 LKR",Out of Stock,https://www.nanotek.lk/product/addlink-spider-s5-16gb-6000mz-ddr5
 Nanotek,Memory Ram,Corsair Vengeance LPX 16GB 3200Mhz DDR4,"52,000 LKR",In Stock,https://www.nanotek.lk/product/corsair-vengeance-lpx-16gb-3200mhz-ddr4
 Nanotek,Memory Ram,CORSAIR VENGEANCE DDR5 16GB 6000MHZ - Intel,"96,000 LKR",In Stock,https://www.nanotek.lk/product/corsair-vengeance-ddr5-16gb-6000mhz-intel
 Nanotek,Memory Ram,TEAM TFORCE DELTAα RGB 64GB 6000MHZ DDR5 - AMD KIT,"379,000 LKR",In Stock,https://www.nanotek.lk/product/team-tforce-deltaa-rgb-64gb-6000mhz-ddr5-amd-kit
