@@ -1,9 +1,9 @@
 {
-  "total_skus": 9959,
+  "total_skus": 9939,
   "active_stores": 11,
   "total_categories": 10,
-  "in_stock_skus": 5810,
-  "in_stock_rate": 58.3,
+  "in_stock_skus": 5789,
+  "in_stock_rate": 58.2,
   "categories": [
     {
       "Category": "Accessories / Other",
@@ -35,8 +35,8 @@
     },
     {
       "Category": "GPU",
-      "count": 579,
-      "avg_price": 266557.0,
+      "count": 561,
+      "avg_price": 271682.0,
       "min_price": 2500.0,
       "max_price": 3255000.0
     },
@@ -86,8 +86,8 @@
     {
       "Source_Store": "Nanotek",
       "total": 1998,
-      "in_stock": 1112,
-      "in_stock_rate": 55.7
+      "in_stock": 1111,
+      "in_stock_rate": 55.6
     },
     {
       "Source_Store": "Red Tech",
@@ -97,8 +97,8 @@
     },
     {
       "Source_Store": "Tulip Computers",
-      "total": 892,
-      "in_stock": 892,
+      "total": 874,
+      "in_stock": 874,
       "in_stock_rate": 100.0
     },
     {
@@ -121,8 +121,8 @@
     },
     {
       "Source_Store": "Game Street",
-      "total": 414,
-      "in_stock": 414,
+      "total": 412,
+      "in_stock": 412,
       "in_stock_rate": 100.0
     },
     {

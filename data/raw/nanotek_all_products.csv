@@ -1,6 +1,6 @@
 ﻿Source_Store,Category,Title,Price,Stock,URL
 Nanotek,Graphics Card,ASUS Dual GeForce RTX 5060 8GB OC GDDR7,"229,000 LKR",In Stock,https://www.nanotek.lk/product/asus-dual-geforce-rtx-5060-8gb-oc-gddr7
-Nanotek,Graphics Card,ASUS Dual GeForce RTX 5050 8GB GDDR6 OC Edition,"159,000 LKR",In Stock,https://www.nanotek.lk/product/asus-dual-geforce-rtx-5050-8gb-gddr6-oc-edition-1
+Nanotek,Graphics Card,ASUS Dual GeForce RTX 5050 8GB GDDR6 OC Edition,"159,000 LKR",Out of Stock,https://www.nanotek.lk/product/asus-dual-geforce-rtx-5050-8gb-gddr6-oc-edition-1
 Nanotek,Graphics Card,ASUS PRIME RTX 5050 8GB OC,"172,000 LKR",In Stock,https://www.nanotek.lk/product/asus-prime-rtx-5050-8gb-oc
 Nanotek,Graphics Card,ASUS Dual GeForce RTX 5060 Ti 8GB GDDR7 OC,"289,000 LKR",In Stock,https://www.nanotek.lk/product/asus-dual-geforce-rtx-5060-ti-8gb-gddr7-oc
 Nanotek,Graphics Card,AFOX GTX 1050 Ti 4GB Dual Fan,"57,500 LKR",In Stock,https://www.nanotek.lk/product/afox-gtx-1050-ti-4gb-dual-fan
@@ -67,7 +67,7 @@ Nanotek,Apple,70W USB-C Power Adapter,"29,500 LKR",In Stock,https://www.nanotek.
 Nanotek,Apple,"APPLE MACBOOK PRO M6 14"" 24GB 1TB","859,000 LKR",In Stock,https://www.nanotek.lk/product/apple-macbook-pro-m6-14-24gb-1tb
 Nanotek,Apple,"APPLE MACBOOK AIR M5 13"" 24GB 1TB","649,000 LKR",In Stock,https://www.nanotek.lk/product/apple-macbook-air-m5-13-24gb-1tb
 Nanotek,Apple,APPLE MAC MINI M6 24GB 512GB,"609,000 LKR",In Stock,https://www.nanotek.lk/product/apple-mac-mini-m6-24gb-512gb
-Nanotek,Apple,APPLE MAC MINI M6 16GB 256GB,"329,000 LKR",ETA 7TH OF JANUARY,https://www.nanotek.lk/product/apple-mac-mini-m6-16gb-256gb
+Nanotek,Apple,APPLE MAC MINI M6 16GB 256GB,"329,000 LKR",In Stock,https://www.nanotek.lk/product/apple-mac-mini-m6-16gb-256gb
 Nanotek,Apple,APPLE MAC MINI M6 16GB 512GB,"459,000 LKR",In Stock,https://www.nanotek.lk/product/apple-mac-mini-m6-16gb-512gb
 Nanotek,Apple,APPLE MAC MINI M4 16GB 512GB,"349,000 LKR",In Stock,https://www.nanotek.lk/product/apple-mac-mini-m4-16gb-512gb
 Nanotek,Apple,ACASIS 10GBPS MAC MINI M4 DOCK & DUAL BAY SSD ENCLOSURE - M001,"36,000 LKR",In Stock,https://www.nanotek.lk/product/acasis-10gbps-mac-mini-m4-dock-dual-bay-ssd-enclosure-m001
@@ -93,7 +93,7 @@ Nanotek,Mobile Phones Tablets,Honor X9D 5G,"135,000 LKR149,000 LKR",Out of Stock
 Nanotek,Mobile Phones Tablets,ONEPLUS NORD 5,"199,000 LKR",Out of Stock,https://www.nanotek.lk/product/oneplus-nord-5
 Nanotek,Mobile Phones Tablets,OSCAL PAD 90,"52,500 LKR",Out of Stock,https://www.nanotek.lk/product/oscal-pad-90
 Nanotek,Mobile Phones Tablets,OSCAL PAD 9,"47,500 LKR",Out of Stock,https://www.nanotek.lk/product/oscal-pad-9
-Nanotek,Ai Pc Aio Nuc Systems,MSI EdgeXpert MS-C931 AI Supercomputer NVIDIA DGX Spark NVIDIA GB10,"3,749,000 LKR",ETA 01st January,https://www.nanotek.lk/product/msi-edgexpert-ms-c931-ai-supercomputer-nvidia-dgx-spark-nvidia-gb10
+Nanotek,Ai Pc Aio Nuc Systems,MSI EdgeXpert MS-C931 AI Supercomputer NVIDIA DGX Spark NVIDIA GB10,"3,749,000 LKR",In Stock,https://www.nanotek.lk/product/msi-edgexpert-ms-c931-ai-supercomputer-nvidia-dgx-spark-nvidia-gb10
 Nanotek,Ai Pc Aio Nuc Systems,CHUWI COREBOX CWI601 I5 12TH GEN,"205,000 LKR",In Stock,https://www.nanotek.lk/product/chuwi-corebox-cwi601-i5-12th-gen
 Nanotek,Ai Pc Aio Nuc Systems,Lenovo IdeaCentre AIO (All In One) 24ARR9 Ryzen 7,"365,000 LKR",In Stock,https://www.nanotek.lk/product/lenovo-ideacentre-aio-all-in-one-24arr9-ryzen-7
 Nanotek,Ai Pc Aio Nuc Systems,Chuwi LarkBox X  i3 12th gen,"140,000 LKR",In Stock,https://www.nanotek.lk/product/chuwi-larkbox-x-i3-12th-gen
